@@ -1,0 +1,160 @@
+{
+  "schema_version": "2.0",
+  "security_profile": "hardened",
+  "generated_at_utc": "2026-12-07T16:39:19.724475Z",
+  "runtime": {
+    "python_version": "3.14.3",
+    "node_version": "v24.15.0",
+    "edge_version": "158.0.4370.61",
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "origins": {
+    "op": "http://127.0.0.1:4000",
+    "rp1": "http://127.0.0.2:4001",
+    "rp2": "http://127.0.0.3:4002"
+  },
+  "metrics": {
+    "total_http_hops": 51,
+    "scenario_a_hops": 5,
+    "scenario_b_hops": 4,
+    "scenario_c_hops": 30,
+    "scenario_d_hops": 12,
+    "scenario_a_duration_ms": 64.55,
+    "scenario_b_duration_ms": 61.19,
+    "scenario_c_duration_ms": 285.26,
+    "scenario_d_duration_ms": 100.53,
+    "avg_hop_latency_ms": 10.03,
+    "scenario_b_login_posts": 0,
+    "security_controls_passed": 13,
+    "security_controls_total": 13,
+    "logical_controls_passed": 12,
+    "logical_controls_total": 12,
+    "nc_groups_passed": 10,
+    "nc_groups_total": 10,
+    "nc_subtests_passed": 11,
+    "nc_subtests_total": 11,
+    "sc_passed": 2,
+    "sc_total": 2
+  },
+  "scenarios": {
+    "scenario_a": {
+      "passed": true,
+      "rp1_sub": "hust-sv-20220001",
+      "rp1_aud": "rp1-portal",
+      "rp1_nonce": "oDF0rJrFyGtkocYBJpHB8RtmyJ7HIxA409oRAHD-Azo",
+      "rp1_at_hash": "JUoNXr-upISPkyOb02NH9Q"
+    },
+    "scenario_b": {
+      "passed": true,
+      "silent_sso_verified": true,
+      "login_posts_count": 0,
+      "rp2_sub": "hust-sv-20220001",
+      "rp2_aud": "rp2-docs",
+      "rp2_nonce": "xvSwJqIme_FkJQUUfo0Qz5h2ZrG6-0BczlhUaCbimSE",
+      "nonce_distinct_from_rp1": true
+    },
+    "scenario_c": {
+      "passed": true,
+      "nc_groups_passed": 10,
+      "nc_groups_total": 10,
+      "nc_subtests_passed": 11,
+      "all_controls_passed": true
+    },
+    "scenario_d": {
+      "passed": true,
+      "revoke_status": 200,
+      "post_revoke_userinfo_status": 401,
+      "logout_clears_op_cookie": true,
+      "rp1_session_invalidated": true,
+      "rp2_session_invalidated": true
+    }
+  },
+  "regression_comparison": {
+    "total_negative_subtests": 11,
+    "logical_nc_groups": 10,
+    "baseline_vulnerable_count": 11,
+    "hardened_blocked_count": 11,
+    "regression_verified": true
+  },
+  "browser_cdp_verification": {
+    "viewport": "1280x820",
+    "scenario_b_browser_login_posts": 0,
+    "scenario_b_saw_op_authorize": true,
+    "scenario_b_saw_rp2_callback": true,
+    "post_logout_rp1_forces_login": true,
+    "screenshots": [
+      {
+        "filename": "01_op_login.png",
+        "width": 1280,
+        "height": 820,
+        "size_bytes": 12831,
+        "sha256": "d3e84fdc680b6ce78cf91c02f927b4cad4b8bbfdc9e20b7c97f706bc689adc94"
+      },
+      {
+        "filename": "02_rp1_logged_in.png",
+        "width": 1280,
+        "height": 820,
+        "size_bytes": 17941,
+        "sha256": "a7849991d86cf96810f52368c76190711332ceff15e23c0a53c9ac200d310269"
+      },
+      {
+        "filename": "03_rp2_sso_auto_logged_in.png",
+        "width": 1280,
+        "height": 820,
+        "size_bytes": 17822,
+        "sha256": "a77ec52a9a78d588df773c147b8d4a339eec41c656047193260b96cce14af0f0"
+      },
+      {
+        "filename": "04_post_logout.png",
+        "width": 1280,
+        "height": 820,
+        "size_bytes": 11728,
+        "sha256": "a5a92c5db63506b5babd27d46d0d6e38f4891a5c116abd6437ba24e2ffdc2f3f"
+      },
+      {
+        "filename": "05_post_logout_rp1_reauth.png",
+        "width": 1280,
+        "height": 820,
+        "size_bytes": 12831,
+        "sha256": "d3e84fdc680b6ce78cf91c02f927b4cad4b8bbfdc9e20b7c97f706bc689adc94"
+      }
+    ]
+  },
+  "logs": [
+    {
+      "filename": "op_server.log",
+      "size_bytes": 13412,
+      "line_count": 51
+    },
+    {
+      "filename": "rp1_server.log",
+      "size_bytes": 3872,
+      "line_count": 17
+    },
+    {
+      "filename": "rp2_server.log",
+      "size_bytes": 3134,
+      "line_count": 13
+    }
+  ],
+  "secret_hygiene": {
+    "checked_files": [
+      "http_traces.json",
+      "op_server.log",
+      "regression_summary.json",
+      "rp1_server.log",
+      "rp2_server.log",
+      "security_controls.json"
+    ],
+    "leaks_found": 0
+  },
+  "cleanup": {
+    "all_child_procs_terminated": true,
+    "ports_released": {
+      "127.0.0.1:4000": true,
+      "127.0.0.2:4001": true,
+      "127.0.0.3:4002": true
+    },
+    "temp_dirs_removed": true
+  }
+}

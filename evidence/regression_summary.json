@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-07T16:39:19.134623Z",
+  "profiles_compared": [
+    "baseline",
+    "hardened"
+  ],
+  "summary": {
+    "total_negative_subtests": 11,
+    "logical_nc_groups": 10,
+    "baseline_vulnerable_count": 11,
+    "hardened_blocked_count": 11,
+    "regression_verified": true
+  },
+  "comparisons": [
+    {
+      "control_id": "NC-01",
+      "group_id": "NC-01",
+      "name": "Tampered PKCE code_verifier rejection",
+      "standard_ref": "RFC 7636 §4.6 & RFC 9700 §2.1.1",
+      "baseline_status": 200,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "OP issued tokens (HTTP 200) despite mismatched PKCE code_verifier",
+      "hardened_status": 400,
+      "hardened_error": "invalid_grant",
+      "hardened_blocked": true,
+      "guard_summary": "OP rejected mismatched SHA-256 PKCE verifier with HTTP 400 invalid_grant."
+    },
+    {
+      "control_id": "NC-02",
+      "group_id": "NC-02",
+      "name": "Login-CSRF state & tx cookie binding on RP callback",
+      "standard_ref": "RFC 6749 §10.12 & RFC 9700 §4.7",
+      "baseline_status": 200,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "RP1 accepted uninitiated callback without rp1_tx/state binding and created victim session (HTTP 200)",
+      "hardened_status": 403,
+      "hardened_error": "invalid_state",
+      "hardened_blocked": true,
+      "guard_summary": "RP1 rejected both uninitiated callback injection (missing rp1_tx) and tampered state with HTTP 403 invalid_state and created no session."
+    },
+    {
+      "control_id": "NC-03a",
+      "group_id": "NC-03",
+      "name": "ID Token nonce mismatch rejection",
+      "standard_ref": "OIDC Core 1.0 §3.1.3.7",
+      "baseline_status": 200,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "RP1 accepted ID Token with forged nonce and created session (HTTP 200)",
+      "hardened_status": 401,
+      "hardened_error": "nonce_mismatch",
+      "hardened_blocked": true,
+      "guard_summary": "rp1_server.mjs rejected forged nonce from rogue OP with HTTP 401 nonce_mismatch."
+    },
+    {
+      "control_id": "NC-03b",
+      "group_id": "NC-03",
+      "name": "Tampered ID Token RS256 signature rejection",
+      "standard_ref": "OIDC Core 1.0 §3.1.3.7 & RFC 8725 §3.3",
+      "baseline_status": 200,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "RP1 accepted ID Token with tampered RS256 signature and created session (HTTP 200)",
+      "hardened_status": 401,
+      "hardened_error": "invalid_signature",
+      "hardened_blocked": true,
+      "guard_summary": "rp1_server.mjs rejected tampered JWS signature via JWKS RS256 verification with HTTP 401 invalid_signature."
+    },
+    {
+      "control_id": "NC-04",
+      "group_id": "NC-04",
+      "name": "Single-use authorization code replay rejection & token revocation",
+      "standard_ref": "RFC 6749 §4.1.2 & RFC 9700 §4.5.2",
+      "baseline_status": 200,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "OP allowed authorization code replay and issued duplicate tokens (HTTP 200)",
+      "hardened_status": 400,
+      "hardened_error": "invalid_grant",
+      "hardened_blocked": true,
+      "guard_summary": "First exchange succeeded (200); code replay rejected with 400 invalid_grant and OP revoked previously issued tokens (/userinfo 200 -> 401)."
+    },
+    {
+      "control_id": "NC-05",
+      "group_id": "NC-05",
+      "name": "Unregistered redirect_uri host rejection without redirect",
+      "standard_ref": "RFC 6749 §4.1.2.1 & RFC 9700 §4.1",
+      "baseline_status": 302,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "OP accepted unregistered redirect_uri and redirected authorization code to http://127.0.0.9:9999/evil (HTTP 302)",
+      "hardened_status": 400,
+      "hardened_error": "invalid_request",
+      "hardened_blocked": true,
+      "guard_summary": "OP returned 400 invalid_request directly with no Location header (zero open redirect)."
+    },
+    {
+      "control_id": "NC-06",
+      "group_id": "NC-06",
+      "name": "Prefix & path-traversal redirect_uri exact-match enforcement",
+      "standard_ref": "RFC 9700 §4.1.1",
+      "baseline_status": 302,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "OP prefix-match accepted /callback/../out (302) and RP1 /out redirected to http://127.0.0.9:9999/collector (HTTP 302)",
+      "hardened_status": 400,
+      "hardened_error": "invalid_request",
+      "hardened_blocked": true,
+      "guard_summary": "OP enforced exact string redirect_uri matching (no prefix/normalization) and returned 400 invalid_request with 0 Location header."
+    },
+    {
+      "control_id": "NC-07",
+      "group_id": "NC-07",
+      "name": "Legacy Implicit Flow (response_type=token) rejection",
+      "standard_ref": "RFC 9700 §2.1.2",
+      "baseline_status": 302,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "OP allowed response_type=token and exposed Bearer access_token in Location URL fragment (HTTP 302)",
+      "hardened_status": 400,
+      "hardened_error": "unsupported_response_type",
+      "hardened_blocked": true,
+      "guard_summary": "OP disabled Implicit Flow and returned 400 unsupported_response_type directly without issuing fragment tokens."
+    },
+    {
+      "control_id": "NC-08",
+      "group_id": "NC-08",
+      "name": "Mismatched redirect_uri at Token Endpoint rejection",
+      "standard_ref": "RFC 6749 §4.1.3 & RFC 9700 §4.1",
+      "baseline_status": 200,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "OP skipped /token redirect_uri binding check and issued tokens (HTTP 200)",
+      "hardened_status": 400,
+      "hardened_error": "invalid_grant",
+      "hardened_blocked": true,
+      "guard_summary": "OP verified redirect_uri equality against issued authorization code and rejected mismatch with 400 invalid_grant."
+    },
+    {
+      "control_id": "NC-09",
+      "group_id": "NC-09",
+      "name": "Unsecured JWT (alg=none) rejection",
+      "standard_ref": "RFC 8725 §3.1 & OIDC Core 1.0 §3.1.3.7",
+      "baseline_status": 200,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "RP1 accepted unsecured alg=none ID Token and created session (HTTP 200)",
+      "hardened_status": 401,
+      "hardened_error": "unsupported_alg",
+      "hardened_blocked": true,
+      "guard_summary": "rp1_server.mjs enforced RS256-only allowlist and rejected alg=none JWT with HTTP 401 unsupported_alg."
+    },
+    {
+      "control_id": "NC-10",
+      "group_id": "NC-10",
+      "name": "Cross-RP ID Token audience replay rejection",
+      "standard_ref": "OIDC Core 1.0 §3.1.3.7 & RFC 8725 §3.9",
+      "baseline_status": 200,
+      "baseline_vulnerable": true,
+      "baseline_outcome": "RP2 accepted ID Token with aud=rp1-portal and created session (HTTP 200)",
+      "hardened_status": 401,
+      "hardened_error": "invalid_aud",
+      "hardened_blocked": true,
+      "guard_summary": "rp2_server.mjs rejected ID Token bound to aud=rp1-portal with HTTP 401 invalid_aud."
+    }
+  ]
+}

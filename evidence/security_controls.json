@@ -1,0 +1,258 @@
+{
+  "schema_version": "2.0",
+  "security_profile": "hardened",
+  "generated_at_utc": "2026-12-07T16:39:20.091618Z",
+  "overall_passed": true,
+  "total_tests": 13,
+  "passed_count": 13,
+  "logical_controls_total": 12,
+  "logical_controls_passed": 12,
+  "nc_groups_total": 10,
+  "nc_groups_passed": 10,
+  "nc_subtests_total": 11,
+  "nc_subtests_passed": 11,
+  "sc_total": 2,
+  "sc_passed": 2,
+  "controls": [
+    {
+      "control_id": "NC-01",
+      "group_id": "NC-01",
+      "name": "Tampered PKCE code_verifier rejection",
+      "standard_ref": "RFC 7636 §4.6 & RFC 9700 §2.1.1",
+      "attack_vector": "Authorization code exchanged with altered PKCE code_verifier",
+      "target_endpoint": "POST http://127.0.0.1:4000/token",
+      "expected_http_status": 400,
+      "actual_http_status": 400,
+      "expected_error_code": "invalid_grant",
+      "actual_response_body": {
+        "error": "invalid_grant",
+        "error_description": "PKCE code_verifier mismatch or invalid RFC 7636 format"
+      },
+      "duration_ms": 44.53,
+      "passed": true,
+      "evidence_notes": "OP rejected mismatched SHA-256 PKCE verifier with HTTP 400 invalid_grant."
+    },
+    {
+      "control_id": "NC-02",
+      "group_id": "NC-02",
+      "name": "Login-CSRF state & tx cookie binding on RP callback",
+      "standard_ref": "RFC 6749 §10.12 & RFC 9700 §4.7",
+      "attack_vector": "Uninitiated callback injection carrying valid code from another session (plus tampered state check)",
+      "target_endpoint": "GET http://127.0.0.2:4001/callback",
+      "expected_http_status": 403,
+      "actual_http_status": 403,
+      "expected_error_code": "invalid_state",
+      "actual_response_body": {
+        "error": "invalid_state",
+        "error_description": "Missing, expired, or mismatched OAuth state parameter"
+      },
+      "duration_ms": 64.19,
+      "passed": true,
+      "evidence_notes": "RP1 rejected both uninitiated callback injection (missing rp1_tx) and tampered state with HTTP 403 invalid_state and created no session."
+    },
+    {
+      "control_id": "NC-03a",
+      "group_id": "NC-03",
+      "name": "ID Token nonce mismatch rejection",
+      "standard_ref": "OIDC Core 1.0 §3.1.3.7",
+      "attack_vector": "OP/IdP returns valid RS256 id_token carrying forged/mismatched nonce",
+      "target_endpoint": "GET http://127.0.0.2:56659/callback (rp1_server.mjs)",
+      "expected_http_status": 401,
+      "actual_http_status": 401,
+      "expected_error_code": "nonce_mismatch",
+      "actual_response_body": {
+        "error": "nonce_mismatch",
+        "error_description": "ID Token nonce does not match transaction nonce"
+      },
+      "session_created": false,
+      "duration_ms": 37.62,
+      "passed": true,
+      "evidence_notes": "rp1_server.mjs rejected forged nonce from rogue OP with HTTP 401 nonce_mismatch."
+    },
+    {
+      "control_id": "NC-03b",
+      "group_id": "NC-03",
+      "name": "Tampered ID Token RS256 signature rejection",
+      "standard_ref": "OIDC Core 1.0 §3.1.3.7 & RFC 8725 §3.3",
+      "attack_vector": "ID Token RS256 signature byte flipped after signing",
+      "target_endpoint": "GET http://127.0.0.2:56659/callback (rp1_server.mjs)",
+      "expected_http_status": 401,
+      "actual_http_status": 401,
+      "expected_error_code": "invalid_signature",
+      "actual_response_body": {
+        "error": "invalid_signature",
+        "error_description": "RS256 signature verification failed"
+      },
+      "session_created": false,
+      "duration_ms": 20.34,
+      "passed": true,
+      "evidence_notes": "rp1_server.mjs rejected tampered JWS signature via JWKS RS256 verification with HTTP 401 invalid_signature."
+    },
+    {
+      "control_id": "NC-04",
+      "group_id": "NC-04",
+      "name": "Single-use authorization code replay rejection & token revocation",
+      "standard_ref": "RFC 6749 §4.1.2 & RFC 9700 §4.5.2",
+      "attack_vector": "Replaying an already-redeemed authorization code at /token",
+      "target_endpoint": "POST http://127.0.0.1:4000/token",
+      "expected_http_status": 400,
+      "actual_http_status": 400,
+      "expected_error_code": "invalid_grant",
+      "actual_response_body": {
+        "error": "invalid_grant",
+        "error_description": "Authorization code already used"
+      },
+      "duration_ms": 53.79,
+      "passed": true,
+      "evidence_notes": "First exchange succeeded (200); code replay rejected with 400 invalid_grant and OP revoked previously issued tokens (/userinfo 200 -> 401)."
+    },
+    {
+      "control_id": "NC-05",
+      "group_id": "NC-05",
+      "name": "Unregistered redirect_uri host rejection without redirect",
+      "standard_ref": "RFC 6749 §4.1.2.1 & RFC 9700 §4.1",
+      "attack_vector": "Authorization request pointing redirect_uri to unregistered host",
+      "target_endpoint": "GET http://127.0.0.1:4000/authorize",
+      "expected_http_status": 400,
+      "actual_http_status": 400,
+      "expected_error_code": "invalid_request",
+      "actual_response_body": {
+        "error": "invalid_request",
+        "error_description": "Unregistered or missing redirect_uri"
+      },
+      "duration_ms": 14.18,
+      "passed": true,
+      "evidence_notes": "OP returned 400 invalid_request directly with no Location header (zero open redirect)."
+    },
+    {
+      "control_id": "NC-06",
+      "group_id": "NC-06",
+      "name": "Prefix & path-traversal redirect_uri exact-match enforcement",
+      "standard_ref": "RFC 9700 §4.1.1",
+      "attack_vector": "Authorization request with prefix/path-traversal redirect_uri (/callback/../out)",
+      "target_endpoint": "GET http://127.0.0.1:4000/authorize",
+      "expected_http_status": 400,
+      "actual_http_status": 400,
+      "expected_error_code": "invalid_request",
+      "actual_response_body": {
+        "error": "invalid_request",
+        "error_description": "Unregistered or missing redirect_uri"
+      },
+      "duration_ms": 1.89,
+      "passed": true,
+      "evidence_notes": "OP enforced exact string redirect_uri matching (no prefix/normalization) and returned 400 invalid_request with 0 Location header."
+    },
+    {
+      "control_id": "NC-07",
+      "group_id": "NC-07",
+      "name": "Legacy Implicit Flow (response_type=token) rejection",
+      "standard_ref": "RFC 9700 §2.1.2",
+      "attack_vector": "Authorization request attempting Implicit Flow response_type=token",
+      "target_endpoint": "GET http://127.0.0.1:4000/authorize",
+      "expected_http_status": 400,
+      "actual_http_status": 400,
+      "expected_error_code": "unsupported_response_type",
+      "actual_response_body": {
+        "error": "unsupported_response_type",
+        "error_description": "Only response_type=code is supported (RFC 9700 §2.1.2)"
+      },
+      "duration_ms": 12.89,
+      "passed": true,
+      "evidence_notes": "OP disabled Implicit Flow and returned 400 unsupported_response_type directly without issuing fragment tokens."
+    },
+    {
+      "control_id": "NC-08",
+      "group_id": "NC-08",
+      "name": "Mismatched redirect_uri at Token Endpoint rejection",
+      "standard_ref": "RFC 6749 §4.1.3 & RFC 9700 §4.1",
+      "attack_vector": "Token exchange presenting different redirect_uri than /authorize transaction",
+      "target_endpoint": "POST http://127.0.0.1:4000/token",
+      "expected_http_status": 400,
+      "actual_http_status": 400,
+      "expected_error_code": "invalid_grant",
+      "actual_response_body": {
+        "error": "invalid_grant",
+        "error_description": "redirect_uri mismatch"
+      },
+      "duration_ms": 19.03,
+      "passed": true,
+      "evidence_notes": "OP verified redirect_uri equality against issued authorization code and rejected mismatch with 400 invalid_grant."
+    },
+    {
+      "control_id": "NC-09",
+      "group_id": "NC-09",
+      "name": "Unsecured JWT (alg=none) rejection",
+      "standard_ref": "RFC 8725 §3.1 & OIDC Core 1.0 §3.1.3.7",
+      "attack_vector": "Rogue OP issues unsigned ID Token with header alg=none",
+      "target_endpoint": "GET http://127.0.0.2:56659/callback (rp1_server.mjs)",
+      "expected_http_status": 401,
+      "actual_http_status": 401,
+      "expected_error_code": "unsupported_alg",
+      "actual_response_body": {
+        "error": "unsupported_alg",
+        "error_description": "Unsupported alg: none"
+      },
+      "session_created": false,
+      "duration_ms": 51.13,
+      "passed": true,
+      "evidence_notes": "rp1_server.mjs enforced RS256-only allowlist and rejected alg=none JWT with HTTP 401 unsupported_alg."
+    },
+    {
+      "control_id": "NC-10",
+      "group_id": "NC-10",
+      "name": "Cross-RP ID Token audience replay rejection",
+      "standard_ref": "OIDC Core 1.0 §3.1.3.7 & RFC 8725 §3.9",
+      "attack_vector": "ID Token minted with aud=rp1-portal presented to rp2-docs callback",
+      "target_endpoint": "GET http://127.0.0.3:56660/callback (rp2_server.mjs)",
+      "expected_http_status": 401,
+      "actual_http_status": 401,
+      "expected_error_code": "invalid_aud",
+      "actual_response_body": {
+        "error": "invalid_aud",
+        "error_description": "Invalid aud for client_id=rp2-docs"
+      },
+      "session_created": false,
+      "duration_ms": 11.74,
+      "passed": true,
+      "evidence_notes": "rp2_server.mjs rejected ID Token bound to aud=rp1-portal with HTTP 401 invalid_aud."
+    },
+    {
+      "control_id": "SC-D1_REVOKE",
+      "group_id": "SC-D1",
+      "name": "RFC 7009 Token Revocation enforcement on UserInfo",
+      "standard_ref": "RFC 7009 §2.1-2.2",
+      "attack_vector": "Using a revoked access_token against /userinfo",
+      "target_endpoint": "POST http://127.0.0.1:4000/revoke -> GET http://127.0.0.1:4000/userinfo",
+      "expected_http_status": 401,
+      "actual_http_status": 401,
+      "expected_error_code": "invalid_token",
+      "actual_response_body": {
+        "error": "invalid_token",
+        "error_description": "Token is invalid, expired, or revoked"
+      },
+      "duration_ms": 46.91,
+      "passed": true,
+      "evidence_notes": "UserInfo succeeded (200) before /revoke, and rejected (401 invalid_token) immediately after /revoke."
+    },
+    {
+      "control_id": "SC-D2_LOGOUT",
+      "group_id": "SC-D2",
+      "name": "Single Logout (OP op_sso_sid clear + Back-Channel Logout to RP1 & RP2)",
+      "standard_ref": "OIDC RP-Initiated Logout 1.0 & Back-Channel Logout 1.0",
+      "attack_vector": "Post-logout session reuse on RP1, RP2, or silent SSO on OP",
+      "target_endpoint": "GET http://127.0.0.1:4000/logout",
+      "expected_http_status": 401,
+      "actual_http_status": 401,
+      "expected_error_code": "reauth_required",
+      "actual_response_body": {
+        "op_cookie_cleared": true,
+        "rp1_session_status": 401,
+        "rp2_session_status": 401,
+        "fresh_visit_prompts_login": true
+      },
+      "duration_ms": 63.82,
+      "passed": true,
+      "evidence_notes": "OP cleared op_sso_sid (Max-Age=0) and sent RS256 logout+jwt to RP1 & RP2; both RP sessions returned 401 and fresh RP1 visit forced OP login."
+    }
+  ]
+}
