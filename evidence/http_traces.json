@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "security_profile": "hardened",
-  "generated_at_utc": "2026-12-07T16:39:20.068479Z",
+  "generated_at_utc": "2026-12-07T16:50:56.677105Z",
   "lab_origins": {
     "op": "http://127.0.0.1:4000",
     "rp1": "http://127.0.0.2:4001",
@@ -12,8 +12,8 @@
       "hop_id": 1,
       "scenario": "A",
       "step": "A1_rp1_unauthenticated_hop1",
-      "timestamp_utc": "2026-12-07T16:39:09.002551Z",
-      "duration_ms": 21.12,
+      "timestamp_utc": "2026-12-07T16:50:45.884060Z",
+      "duration_ms": 15.09,
       "method": "GET",
       "url": "http://127.0.0.2:4001/",
       "origin": "http://127.0.0.2:4001",
@@ -23,11 +23,11 @@
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=5nj5AyZe6qpVNBTkAeexkMgclME9qEAKyPigHxfnajE&nonce=oDF0rJrFyGtkocYBJpHB8RtmyJ7HIxA409oRAHD-Azo&code_challenge=7g25aXn-hHAR3gbG0XKR32bAeGuWJDyjSvgf1SDRN8I&code_challenge_method=S256",
+      "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=C4Ekhbzi1NQg0nreAlny0QPDjLeAWpt17QxOfHVtBv4&nonce=cxjpz4HrCdAN5IXZxwwAbjhf5AYeyj-RahPwyjQ6tmM&code_challenge=BcqBHPNqZ6YeCQ4kovoRLM68nmKk7JNc9EDfXBM3etQ&code_challenge_method=S256",
       "set_cookies": [
         {
           "name": "rp1_tx",
-          "value_preview": "pnJi2spP...",
+          "value_preview": "rDkWEnFh...",
           "origin": "http://127.0.0.2:4001",
           "http_only": true,
           "same_site": "Lax",
@@ -36,11 +36,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=5nj5AyZe6qpVNBTkAeexkMgclME9qEAKyPigHxfnajE&nonce=oDF0rJrFyGtkocYBJpHB8RtmyJ7HIxA409oRAHD-Azo&code_challenge=7g25aXn-hHAR3gbG0XKR32bAeGuWJDyjSvgf1SDRN8I&code_challenge_method=S256",
+        "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=C4Ekhbzi1NQg0nreAlny0QPDjLeAWpt17QxOfHVtBv4&nonce=cxjpz4HrCdAN5IXZxwwAbjhf5AYeyj-RahPwyjQ6tmM&code_challenge=BcqBHPNqZ6YeCQ4kovoRLM68nmKk7JNc9EDfXBM3etQ&code_challenge_method=S256",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:08 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -50,10 +50,10 @@
       "hop_id": 2,
       "scenario": "A",
       "step": "A1_rp1_unauthenticated_hop2",
-      "timestamp_utc": "2026-12-07T16:39:09.005318Z",
-      "duration_ms": 2.49,
+      "timestamp_utc": "2026-12-07T16:50:45.899225Z",
+      "duration_ms": 14.89,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=5nj5AyZe6qpVNBTkAeexkMgclME9qEAKyPigHxfnajE&nonce=oDF0rJrFyGtkocYBJpHB8RtmyJ7HIxA409oRAHD-Azo&code_challenge=7g25aXn-hHAR3gbG0XKR32bAeGuWJDyjSvgf1SDRN8I&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=C4Ekhbzi1NQg0nreAlny0QPDjLeAWpt17QxOfHVtBv4&nonce=cxjpz4HrCdAN5IXZxwwAbjhf5AYeyj-RahPwyjQ6tmM&code_challenge=BcqBHPNqZ6YeCQ4kovoRLM68nmKk7JNc9EDfXBM3etQ&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -68,7 +68,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "4668",
-        "date": "Mon, 07 Dec 2026 16:39:08 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -78,8 +78,8 @@
       "hop_id": 3,
       "scenario": "A",
       "step": "A2_op_login_submit_hop1",
-      "timestamp_utc": "2026-12-07T16:39:09.033904Z",
-      "duration_ms": 27.82,
+      "timestamp_utc": "2026-12-07T16:50:45.916287Z",
+      "duration_ms": 16.35,
       "method": "POST",
       "url": "http://127.0.0.1:4000/login",
       "origin": "http://127.0.0.1:4000",
@@ -88,13 +88,13 @@
         "Host": "127.0.0.1:4000",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "tx=tY3egqNdX_SvUvvfXVZNiYLwaKhMW5e0&username=sv001&password=***REDACTED***",
+      "request_body_masked": "tx=hBY7ft4OBmNzgc-Tas83rlEDtd_HRLcx&username=sv001&password=***REDACTED***",
       "status_code": 302,
-      "location": "http://127.0.0.2:4001/callback?code=d_ZjREQF_FLffZWgnAXYD8fksGX7_bgX&state=5nj5AyZe6qpVNBTkAeexkMgclME9qEAKyPigHxfnajE",
+      "location": "http://127.0.0.2:4001/callback?code=7-Ci2jmg6NAA43Qpu2xKcHBIuSiuJbVR&state=C4Ekhbzi1NQg0nreAlny0QPDjLeAWpt17QxOfHVtBv4",
       "set_cookies": [
         {
           "name": "op_sso_sid",
-          "value_preview": "z7zZt6pi...",
+          "value_preview": "TUVYpKbm...",
           "origin": "http://127.0.0.1:4000",
           "http_only": true,
           "same_site": "Lax",
@@ -103,11 +103,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.2:4001/callback?code=d_ZjREQF_FLffZWgnAXYD8fksGX7_bgX&state=5nj5AyZe6qpVNBTkAeexkMgclME9qEAKyPigHxfnajE",
+        "location": "http://127.0.0.2:4001/callback?code=7-Ci2jmg6NAA43Qpu2xKcHBIuSiuJbVR&state=C4Ekhbzi1NQg0nreAlny0QPDjLeAWpt17QxOfHVtBv4",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -117,20 +117,20 @@
       "hop_id": 4,
       "scenario": "A",
       "step": "A2_op_login_submit_hop2",
-      "timestamp_utc": "2026-12-07T16:39:09.045599Z",
-      "duration_ms": 11.13,
+      "timestamp_utc": "2026-12-07T16:50:45.939706Z",
+      "duration_ms": 22.52,
       "method": "GET",
-      "url": "http://127.0.0.2:4001/callback?code=d_ZjREQF_FLffZWgnAXYD8fksGX7_bgX&state=5nj5AyZe6qpVNBTkAeexkMgclME9qEAKyPigHxfnajE",
+      "url": "http://127.0.0.2:4001/callback?code=7-Ci2jmg6NAA43Qpu2xKcHBIuSiuJbVR&state=C4Ekhbzi1NQg0nreAlny0QPDjLeAWpt17QxOfHVtBv4",
       "origin": "http://127.0.0.2:4001",
       "cookies_sent": [
         {
           "name": "rp1_tx",
-          "value_preview": "pnJi2spP..."
+          "value_preview": "rDkWEnFh..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.2:4001",
-        "Cookie": "rp1_tx=pnJi2spP..."
+        "Cookie": "rp1_tx=rDkWEnFh..."
       },
       "request_body_masked": null,
       "status_code": 302,
@@ -138,7 +138,7 @@
       "set_cookies": [
         {
           "name": "rp1_sid",
-          "value_preview": "HvPWnni2...",
+          "value_preview": "Fvg_ujHJ...",
           "origin": "http://127.0.0.2:4001",
           "http_only": true,
           "same_site": "Lax",
@@ -160,7 +160,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -170,20 +170,20 @@
       "hop_id": 5,
       "scenario": "A",
       "step": "A2_op_login_submit_hop3",
-      "timestamp_utc": "2026-12-07T16:39:09.047919Z",
-      "duration_ms": 1.99,
+      "timestamp_utc": "2026-12-07T16:50:45.942263Z",
+      "duration_ms": 2.16,
       "method": "GET",
       "url": "http://127.0.0.2:4001/",
       "origin": "http://127.0.0.2:4001",
       "cookies_sent": [
         {
           "name": "rp1_sid",
-          "value_preview": "HvPWnni2..."
+          "value_preview": "Fvg_ujHJ..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.2:4001",
-        "Cookie": "rp1_sid=HvPWnni2..."
+        "Cookie": "rp1_sid=Fvg_ujHJ..."
       },
       "request_body_masked": null,
       "status_code": 200,
@@ -194,7 +194,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "5565",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -204,8 +204,8 @@
       "hop_id": 6,
       "scenario": "B",
       "step": "B1_rp2_silent_sso_hop1",
-      "timestamp_utc": "2026-12-07T16:39:09.066238Z",
-      "duration_ms": 2.86,
+      "timestamp_utc": "2026-12-07T16:50:45.947250Z",
+      "duration_ms": 3.1,
       "method": "GET",
       "url": "http://127.0.0.3:4002/",
       "origin": "http://127.0.0.3:4002",
@@ -215,11 +215,11 @@
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A4002%2Fcallback&scope=openid+profile+email&state=9GuIkuxIlCuluP9lcNaXolvFwnLjVem1L9Xt9p9JsEo&nonce=xvSwJqIme_FkJQUUfo0Qz5h2ZrG6-0BczlhUaCbimSE&code_challenge=VlSs7RXqOEhvNe_PJbiPys2iEE8HMUZOIrVYfg7NQXc&code_challenge_method=S256",
+      "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A4002%2Fcallback&scope=openid+profile+email&state=fc4IzXuG9T1x52Md8nZltQ9npWpHqpeF47d6L0XOVBs&nonce=KTjNNzrcrXWjqodHr03MfnuTLqLMo7oaD0Kx2e-BeYQ&code_challenge=iO6DxHVg5ptwZup0LHiJ8CRyEqK-kJ4YK27tSt7Z58Y&code_challenge_method=S256",
       "set_cookies": [
         {
           "name": "rp2_tx",
-          "value_preview": "a7EU018V...",
+          "value_preview": "rQOsnY_0...",
           "origin": "http://127.0.0.3:4002",
           "http_only": true,
           "same_site": "Lax",
@@ -228,11 +228,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A4002%2Fcallback&scope=openid+profile+email&state=9GuIkuxIlCuluP9lcNaXolvFwnLjVem1L9Xt9p9JsEo&nonce=xvSwJqIme_FkJQUUfo0Qz5h2ZrG6-0BczlhUaCbimSE&code_challenge=VlSs7RXqOEhvNe_PJbiPys2iEE8HMUZOIrVYfg7NQXc&code_challenge_method=S256",
+        "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A4002%2Fcallback&scope=openid+profile+email&state=fc4IzXuG9T1x52Md8nZltQ9npWpHqpeF47d6L0XOVBs&nonce=KTjNNzrcrXWjqodHr03MfnuTLqLMo7oaD0Kx2e-BeYQ&code_challenge=iO6DxHVg5ptwZup0LHiJ8CRyEqK-kJ4YK27tSt7Z58Y&code_challenge_method=S256",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -242,31 +242,31 @@
       "hop_id": 7,
       "scenario": "B",
       "step": "B1_rp2_silent_sso_hop2",
-      "timestamp_utc": "2026-12-07T16:39:09.068726Z",
-      "duration_ms": 2.18,
+      "timestamp_utc": "2026-12-07T16:50:45.949512Z",
+      "duration_ms": 2.01,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A4002%2Fcallback&scope=openid+profile+email&state=9GuIkuxIlCuluP9lcNaXolvFwnLjVem1L9Xt9p9JsEo&nonce=xvSwJqIme_FkJQUUfo0Qz5h2ZrG6-0BczlhUaCbimSE&code_challenge=VlSs7RXqOEhvNe_PJbiPys2iEE8HMUZOIrVYfg7NQXc&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A4002%2Fcallback&scope=openid+profile+email&state=fc4IzXuG9T1x52Md8nZltQ9npWpHqpeF47d6L0XOVBs&nonce=KTjNNzrcrXWjqodHr03MfnuTLqLMo7oaD0Kx2e-BeYQ&code_challenge=iO6DxHVg5ptwZup0LHiJ8CRyEqK-kJ4YK27tSt7Z58Y&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "z7zZt6pi..."
+          "value_preview": "TUVYpKbm..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=z7zZt6pi..."
+        "Cookie": "op_sso_sid=TUVYpKbm..."
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.3:4002/callback?code=eebhxKWWMcNM66I0JEOwm_qYfiQBkIhR&state=9GuIkuxIlCuluP9lcNaXolvFwnLjVem1L9Xt9p9JsEo",
+      "location": "http://127.0.0.3:4002/callback?code=yXoZi4uR1Tl2ae7dqOps8jWjVLmmR1yL&state=fc4IzXuG9T1x52Md8nZltQ9npWpHqpeF47d6L0XOVBs",
       "set_cookies": [],
       "response_headers": {
-        "location": "http://127.0.0.3:4002/callback?code=eebhxKWWMcNM66I0JEOwm_qYfiQBkIhR&state=9GuIkuxIlCuluP9lcNaXolvFwnLjVem1L9Xt9p9JsEo",
+        "location": "http://127.0.0.3:4002/callback?code=yXoZi4uR1Tl2ae7dqOps8jWjVLmmR1yL&state=fc4IzXuG9T1x52Md8nZltQ9npWpHqpeF47d6L0XOVBs",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -276,20 +276,20 @@
       "hop_id": 8,
       "scenario": "B",
       "step": "B1_rp2_silent_sso_hop3",
-      "timestamp_utc": "2026-12-07T16:39:09.100279Z",
-      "duration_ms": 31.15,
+      "timestamp_utc": "2026-12-07T16:50:45.960117Z",
+      "duration_ms": 10.19,
       "method": "GET",
-      "url": "http://127.0.0.3:4002/callback?code=eebhxKWWMcNM66I0JEOwm_qYfiQBkIhR&state=9GuIkuxIlCuluP9lcNaXolvFwnLjVem1L9Xt9p9JsEo",
+      "url": "http://127.0.0.3:4002/callback?code=yXoZi4uR1Tl2ae7dqOps8jWjVLmmR1yL&state=fc4IzXuG9T1x52Md8nZltQ9npWpHqpeF47d6L0XOVBs",
       "origin": "http://127.0.0.3:4002",
       "cookies_sent": [
         {
           "name": "rp2_tx",
-          "value_preview": "a7EU018V..."
+          "value_preview": "rQOsnY_0..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.3:4002",
-        "Cookie": "rp2_tx=a7EU018V..."
+        "Cookie": "rp2_tx=rQOsnY_0..."
       },
       "request_body_masked": null,
       "status_code": 302,
@@ -297,7 +297,7 @@
       "set_cookies": [
         {
           "name": "rp2_sid",
-          "value_preview": "a-G8hwW7...",
+          "value_preview": "ao8Yb0Rx...",
           "origin": "http://127.0.0.3:4002",
           "http_only": true,
           "same_site": "Lax",
@@ -319,7 +319,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -329,20 +329,20 @@
       "hop_id": 9,
       "scenario": "B",
       "step": "B1_rp2_silent_sso_hop4",
-      "timestamp_utc": "2026-12-07T16:39:09.125570Z",
-      "duration_ms": 25.0,
+      "timestamp_utc": "2026-12-07T16:50:45.962237Z",
+      "duration_ms": 1.85,
       "method": "GET",
       "url": "http://127.0.0.3:4002/",
       "origin": "http://127.0.0.3:4002",
       "cookies_sent": [
         {
           "name": "rp2_sid",
-          "value_preview": "a-G8hwW7..."
+          "value_preview": "ao8Yb0Rx..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.3:4002",
-        "Cookie": "rp2_sid=a-G8hwW7..."
+        "Cookie": "rp2_sid=ao8Yb0Rx..."
       },
       "request_body_masked": null,
       "status_code": 200,
@@ -353,7 +353,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "5560",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -363,10 +363,10 @@
       "hop_id": 10,
       "scenario": "C",
       "step": "NC01_authorize",
-      "timestamp_utc": "2026-12-07T16:39:09.140934Z",
-      "duration_ms": 13.17,
+      "timestamp_utc": "2026-12-07T16:50:45.976095Z",
+      "duration_ms": 11.92,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=nc01_s&nonce=nc01_n&code_challenge=xhtTPmTHSDa-q3PmhliufAmhUp3eIGPHn2w-EPUt0zE&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=nc01_s&nonce=nc01_n&code_challenge=zWZpHvV-an68bVzcBZcb45GrpRfj_-sQKn2iMe3tokg&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -381,7 +381,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "4668",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -391,8 +391,8 @@
       "hop_id": 11,
       "scenario": "C",
       "step": "NC01_login",
-      "timestamp_utc": "2026-12-07T16:39:09.157085Z",
-      "duration_ms": 15.88,
+      "timestamp_utc": "2026-12-07T16:50:45.978562Z",
+      "duration_ms": 2.09,
       "method": "POST",
       "url": "http://127.0.0.1:4000/login",
       "origin": "http://127.0.0.1:4000",
@@ -401,13 +401,13 @@
         "Host": "127.0.0.1:4000",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "tx=_u8gtHZaoleOe8kfmuzO1ExdwWeVqr-H&username=sv001&password=***REDACTED***",
+      "request_body_masked": "tx=ZD809BQ1o41pEemkoWm8WFikTW7RMeh8&username=sv001&password=***REDACTED***",
       "status_code": 302,
-      "location": "http://127.0.0.2:4001/callback?code=jM5g37g7t-Q-wsVJ7EtU-AB15PJDE0Uo&state=nc01_s",
+      "location": "http://127.0.0.2:4001/callback?code=rNHStk6QvisRq2wMeXiMzz0vCofAoBil&state=nc01_s",
       "set_cookies": [
         {
           "name": "op_sso_sid",
-          "value_preview": "yEAIw2bb...",
+          "value_preview": "kGiFnTwD...",
           "origin": "http://127.0.0.1:4000",
           "http_only": true,
           "same_site": "Lax",
@@ -416,11 +416,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.2:4001/callback?code=jM5g37g7t-Q-wsVJ7EtU-AB15PJDE0Uo&state=nc01_s",
+        "location": "http://127.0.0.2:4001/callback?code=rNHStk6QvisRq2wMeXiMzz0vCofAoBil&state=nc01_s",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -430,23 +430,23 @@
       "hop_id": 12,
       "scenario": "C",
       "step": "NC01_tampered_pkce_token",
-      "timestamp_utc": "2026-12-07T16:39:09.171967Z",
-      "duration_ms": 14.6,
+      "timestamp_utc": "2026-12-07T16:50:45.980516Z",
+      "duration_ms": 1.59,
       "method": "POST",
       "url": "http://127.0.0.1:4000/token",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "yEAIw2bb..."
+          "value_preview": "kGiFnTwD..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=yEAIw2bb...",
+        "Cookie": "op_sso_sid=kGiFnTwD...",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "grant_type=authorization_code&code=jM5g37g7t-Q-wsVJ7EtU-AB15PJDE0Uo&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
+      "request_body_masked": "grant_type=authorization_code&code=rNHStk6QvisRq2wMeXiMzz0vCofAoBil&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
       "status_code": 400,
       "location": null,
       "set_cookies": [],
@@ -455,7 +455,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "111",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -465,10 +465,10 @@
       "hop_id": 13,
       "scenario": "C",
       "step": "NC02_attacker_authorize",
-      "timestamp_utc": "2026-12-07T16:39:09.187201Z",
-      "duration_ms": 14.96,
+      "timestamp_utc": "2026-12-07T16:50:45.982248Z",
+      "duration_ms": 1.43,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=attacker_forged_state&nonce=nc02_attacker_nonce&code_challenge=SB3lgjIa_bWbSW8AlfzVGEfVa-jfx-YaFh9i4Bw8LMY&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=attacker_forged_state&nonce=nc02_attacker_nonce&code_challenge=Wd0HBu5BRz_1hD4aOlmsIJb9dW4ehRgBz-CeGCIra5Q&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -483,7 +483,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "4668",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:45 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -493,8 +493,8 @@
       "hop_id": 14,
       "scenario": "C",
       "step": "NC02_attacker_login",
-      "timestamp_utc": "2026-12-07T16:39:09.202571Z",
-      "duration_ms": 15.11,
+      "timestamp_utc": "2026-12-07T16:50:46.007081Z",
+      "duration_ms": 24.54,
       "method": "POST",
       "url": "http://127.0.0.1:4000/login",
       "origin": "http://127.0.0.1:4000",
@@ -503,13 +503,13 @@
         "Host": "127.0.0.1:4000",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "tx=358-HTzX_fY8_zkVvYw6h39KQ1ffbWmo&username=sv001&password=***REDACTED***",
+      "request_body_masked": "tx=dqpPYolijMerWa3g73fQBchcy91_MbaB&username=sv001&password=***REDACTED***",
       "status_code": 302,
-      "location": "http://127.0.0.2:4001/callback?code=3Zw7SZrB1t2BHwim1ScdGzVSrYIUmOsp&state=attacker_forged_state",
+      "location": "http://127.0.0.2:4001/callback?code=yCWCJ55XHuL5t2HozdPytYTmoRp-vZVL&state=attacker_forged_state",
       "set_cookies": [
         {
           "name": "op_sso_sid",
-          "value_preview": "Y6DFiFNP...",
+          "value_preview": "E5_FbcXW...",
           "origin": "http://127.0.0.1:4000",
           "http_only": true,
           "same_site": "Lax",
@@ -518,11 +518,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.2:4001/callback?code=3Zw7SZrB1t2BHwim1ScdGzVSrYIUmOsp&state=attacker_forged_state",
+        "location": "http://127.0.0.2:4001/callback?code=yCWCJ55XHuL5t2HozdPytYTmoRp-vZVL&state=attacker_forged_state",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:46 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -532,10 +532,10 @@
       "hop_id": 15,
       "scenario": "C",
       "step": "NC02_uninitiated_callback_injection",
-      "timestamp_utc": "2026-12-07T16:39:09.218367Z",
-      "duration_ms": 15.53,
+      "timestamp_utc": "2026-12-07T16:50:46.009016Z",
+      "duration_ms": 1.66,
       "method": "GET",
-      "url": "http://127.0.0.2:4001/callback?code=3Zw7SZrB1t2BHwim1ScdGzVSrYIUmOsp&state=attacker_forged_state",
+      "url": "http://127.0.0.2:4001/callback?code=yCWCJ55XHuL5t2HozdPytYTmoRp-vZVL&state=attacker_forged_state",
       "origin": "http://127.0.0.2:4001",
       "cookies_sent": [],
       "request_headers": {
@@ -560,7 +560,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "110",
-        "date": "Mon, 07 Dec 2026 16:39:09 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:46 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -570,23 +570,23 @@
       "hop_id": 16,
       "scenario": "C",
       "step": "NC-03a_hop1",
-      "timestamp_utc": "2026-12-07T16:39:10.813866Z",
-      "duration_ms": 12.65,
+      "timestamp_utc": "2026-12-07T16:50:47.629799Z",
+      "duration_ms": 16.97,
       "method": "GET",
-      "url": "http://127.0.0.2:56659/",
-      "origin": "http://127.0.0.2:56659",
+      "url": "http://127.0.0.2:62583/",
+      "origin": "http://127.0.0.2:62583",
       "cookies_sent": [],
       "request_headers": {
-        "Host": "127.0.0.2:56659"
+        "Host": "127.0.0.2:62583"
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=o8uRiK_Lbtfp-fqs1lv6pGwERViJYBKg0a3Ep6wqLIE&nonce=Rfyc7vwzEiI7mMSHvVBha8U4QLcY3NFJlUXrpWGsHXE&code_challenge=9aJNh0zFJqxruSBpPpJM96aqE_TVUD6xWRN80IHHK2o&code_challenge_method=S256",
+      "location": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=QyDnSugw7KBXaw0abIpvS7saZq2QqazCKR-8XFQ7viA&nonce=ykyQmSim70Rl953PXfQmBsSl3G_9y-H6CLxDZUoLc8U&code_challenge=pRMa4_0vQlttSuZqN6CpcjzpGAxLgGhNjM0PhSUZbeI&code_challenge_method=S256",
       "set_cookies": [
         {
           "name": "rp1_tx",
-          "value_preview": "-NgjTIOG...",
-          "origin": "http://127.0.0.2:56659",
+          "value_preview": "uHu_YDSZ...",
+          "origin": "http://127.0.0.2:62583",
           "http_only": true,
           "same_site": "Lax",
           "path": "/",
@@ -594,11 +594,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=o8uRiK_Lbtfp-fqs1lv6pGwERViJYBKg0a3Ep6wqLIE&nonce=Rfyc7vwzEiI7mMSHvVBha8U4QLcY3NFJlUXrpWGsHXE&code_challenge=9aJNh0zFJqxruSBpPpJM96aqE_TVUD6xWRN80IHHK2o&code_challenge_method=S256",
+        "location": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=QyDnSugw7KBXaw0abIpvS7saZq2QqazCKR-8XFQ7viA&nonce=ykyQmSim70Rl953PXfQmBsSl3G_9y-H6CLxDZUoLc8U&code_challenge=pRMa4_0vQlttSuZqN6CpcjzpGAxLgGhNjM0PhSUZbeI&code_challenge_method=S256",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -608,24 +608,24 @@
       "hop_id": 17,
       "scenario": "C",
       "step": "NC-03a_hop2",
-      "timestamp_utc": "2026-12-07T16:39:10.828849Z",
-      "duration_ms": 14.79,
+      "timestamp_utc": "2026-12-07T16:50:47.644203Z",
+      "duration_ms": 14.22,
       "method": "GET",
-      "url": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=o8uRiK_Lbtfp-fqs1lv6pGwERViJYBKg0a3Ep6wqLIE&nonce=Rfyc7vwzEiI7mMSHvVBha8U4QLcY3NFJlUXrpWGsHXE&code_challenge=9aJNh0zFJqxruSBpPpJM96aqE_TVUD6xWRN80IHHK2o&code_challenge_method=S256",
-      "origin": "http://127.0.0.1:56658",
+      "url": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=QyDnSugw7KBXaw0abIpvS7saZq2QqazCKR-8XFQ7viA&nonce=ykyQmSim70Rl953PXfQmBsSl3G_9y-H6CLxDZUoLc8U&code_challenge=pRMa4_0vQlttSuZqN6CpcjzpGAxLgGhNjM0PhSUZbeI&code_challenge_method=S256",
+      "origin": "http://127.0.0.1:62582",
       "cookies_sent": [],
       "request_headers": {
-        "Host": "127.0.0.1:56658"
+        "Host": "127.0.0.1:62582"
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.2:56659/callback?code=rogue_nonce_mismatch_7FjotGFcpvucTY5Z&state=o8uRiK_Lbtfp-fqs1lv6pGwERViJYBKg0a3Ep6wqLIE",
+      "location": "http://127.0.0.2:62583/callback?code=rogue_nonce_mismatch_JjpFIBbzCSdkvqvB&state=QyDnSugw7KBXaw0abIpvS7saZq2QqazCKR-8XFQ7viA",
       "set_cookies": [],
       "response_headers": {
-        "location": "http://127.0.0.2:56659/callback?code=rogue_nonce_mismatch_7FjotGFcpvucTY5Z&state=o8uRiK_Lbtfp-fqs1lv6pGwERViJYBKg0a3Ep6wqLIE",
+        "location": "http://127.0.0.2:62583/callback?code=rogue_nonce_mismatch_JjpFIBbzCSdkvqvB&state=QyDnSugw7KBXaw0abIpvS7saZq2QqazCKR-8XFQ7viA",
         "cache-control": "no-store",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -635,20 +635,20 @@
       "hop_id": 18,
       "scenario": "C",
       "step": "NC-03a_hop3",
-      "timestamp_utc": "2026-12-07T16:39:10.837089Z",
-      "duration_ms": 7.94,
+      "timestamp_utc": "2026-12-07T16:50:47.666331Z",
+      "duration_ms": 21.83,
       "method": "GET",
-      "url": "http://127.0.0.2:56659/callback?code=rogue_nonce_mismatch_7FjotGFcpvucTY5Z&state=o8uRiK_Lbtfp-fqs1lv6pGwERViJYBKg0a3Ep6wqLIE",
-      "origin": "http://127.0.0.2:56659",
+      "url": "http://127.0.0.2:62583/callback?code=rogue_nonce_mismatch_JjpFIBbzCSdkvqvB&state=QyDnSugw7KBXaw0abIpvS7saZq2QqazCKR-8XFQ7viA",
+      "origin": "http://127.0.0.2:62583",
       "cookies_sent": [
         {
           "name": "rp1_tx",
-          "value_preview": "-NgjTIOG..."
+          "value_preview": "uHu_YDSZ..."
         }
       ],
       "request_headers": {
-        "Host": "127.0.0.2:56659",
-        "Cookie": "rp1_tx=-NgjTIOG..."
+        "Host": "127.0.0.2:62583",
+        "Cookie": "rp1_tx=uHu_YDSZ..."
       },
       "request_body_masked": null,
       "status_code": 401,
@@ -657,7 +657,7 @@
         {
           "name": "rp1_tx",
           "value_preview": "",
-          "origin": "http://127.0.0.2:56659",
+          "origin": "http://127.0.0.2:62583",
           "http_only": true,
           "same_site": "Lax",
           "path": "/",
@@ -669,7 +669,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "105",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -679,23 +679,23 @@
       "hop_id": 19,
       "scenario": "C",
       "step": "NC-03b_hop1",
-      "timestamp_utc": "2026-12-07T16:39:10.864032Z",
-      "duration_ms": 1.81,
+      "timestamp_utc": "2026-12-07T16:50:47.722831Z",
+      "duration_ms": 16.24,
       "method": "GET",
-      "url": "http://127.0.0.2:56659/",
-      "origin": "http://127.0.0.2:56659",
+      "url": "http://127.0.0.2:62583/",
+      "origin": "http://127.0.0.2:62583",
       "cookies_sent": [],
       "request_headers": {
-        "Host": "127.0.0.2:56659"
+        "Host": "127.0.0.2:62583"
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=EWpO6FhTFDC8BxKpbxa7KzfJFYaX_Buq68_3sK0jTZQ&nonce=Ou93x5gkk1kSEap-rlo_eR25ZvupL9OH8oUjl4oVv0U&code_challenge=M8YElHB0gGdElO5O9X7i-zNNTTugz6qOyu41oFrrYCc&code_challenge_method=S256",
+      "location": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=DBYzDGoRfUcLJZp0S6VzZJ7TE9wpJqSWYH_0hbERLng&nonce=Eg3A_VZkApWHwy8tnKLYG4y2S3fbkwVXbEq83jeE1YI&code_challenge=Ji7jBPme7za1PhreUIb9lHCTjz3oPFxMw5zKYErwxko&code_challenge_method=S256",
       "set_cookies": [
         {
           "name": "rp1_tx",
-          "value_preview": "zNSTIQ7_...",
-          "origin": "http://127.0.0.2:56659",
+          "value_preview": "iPTAFQ82...",
+          "origin": "http://127.0.0.2:62583",
           "http_only": true,
           "same_site": "Lax",
           "path": "/",
@@ -703,11 +703,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=EWpO6FhTFDC8BxKpbxa7KzfJFYaX_Buq68_3sK0jTZQ&nonce=Ou93x5gkk1kSEap-rlo_eR25ZvupL9OH8oUjl4oVv0U&code_challenge=M8YElHB0gGdElO5O9X7i-zNNTTugz6qOyu41oFrrYCc&code_challenge_method=S256",
+        "location": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=DBYzDGoRfUcLJZp0S6VzZJ7TE9wpJqSWYH_0hbERLng&nonce=Eg3A_VZkApWHwy8tnKLYG4y2S3fbkwVXbEq83jeE1YI&code_challenge=Ji7jBPme7za1PhreUIb9lHCTjz3oPFxMw5zKYErwxko&code_challenge_method=S256",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -717,24 +717,24 @@
       "hop_id": 20,
       "scenario": "C",
       "step": "NC-03b_hop2",
-      "timestamp_utc": "2026-12-07T16:39:10.875576Z",
-      "duration_ms": 11.34,
+      "timestamp_utc": "2026-12-07T16:50:47.737416Z",
+      "duration_ms": 14.36,
       "method": "GET",
-      "url": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=EWpO6FhTFDC8BxKpbxa7KzfJFYaX_Buq68_3sK0jTZQ&nonce=Ou93x5gkk1kSEap-rlo_eR25ZvupL9OH8oUjl4oVv0U&code_challenge=M8YElHB0gGdElO5O9X7i-zNNTTugz6qOyu41oFrrYCc&code_challenge_method=S256",
-      "origin": "http://127.0.0.1:56658",
+      "url": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=DBYzDGoRfUcLJZp0S6VzZJ7TE9wpJqSWYH_0hbERLng&nonce=Eg3A_VZkApWHwy8tnKLYG4y2S3fbkwVXbEq83jeE1YI&code_challenge=Ji7jBPme7za1PhreUIb9lHCTjz3oPFxMw5zKYErwxko&code_challenge_method=S256",
+      "origin": "http://127.0.0.1:62582",
       "cookies_sent": [],
       "request_headers": {
-        "Host": "127.0.0.1:56658"
+        "Host": "127.0.0.1:62582"
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.2:56659/callback?code=rogue_tampered_signature_doIgYJWrNGFMEiBD&state=EWpO6FhTFDC8BxKpbxa7KzfJFYaX_Buq68_3sK0jTZQ",
+      "location": "http://127.0.0.2:62583/callback?code=rogue_tampered_signature_ourp_mResxE98d4L&state=DBYzDGoRfUcLJZp0S6VzZJ7TE9wpJqSWYH_0hbERLng",
       "set_cookies": [],
       "response_headers": {
-        "location": "http://127.0.0.2:56659/callback?code=rogue_tampered_signature_doIgYJWrNGFMEiBD&state=EWpO6FhTFDC8BxKpbxa7KzfJFYaX_Buq68_3sK0jTZQ",
+        "location": "http://127.0.0.2:62583/callback?code=rogue_tampered_signature_ourp_mResxE98d4L&state=DBYzDGoRfUcLJZp0S6VzZJ7TE9wpJqSWYH_0hbERLng",
         "cache-control": "no-store",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -744,20 +744,20 @@
       "hop_id": 21,
       "scenario": "C",
       "step": "NC-03b_hop3",
-      "timestamp_utc": "2026-12-07T16:39:10.880747Z",
-      "duration_ms": 4.78,
+      "timestamp_utc": "2026-12-07T16:50:47.755958Z",
+      "duration_ms": 18.19,
       "method": "GET",
-      "url": "http://127.0.0.2:56659/callback?code=rogue_tampered_signature_doIgYJWrNGFMEiBD&state=EWpO6FhTFDC8BxKpbxa7KzfJFYaX_Buq68_3sK0jTZQ",
-      "origin": "http://127.0.0.2:56659",
+      "url": "http://127.0.0.2:62583/callback?code=rogue_tampered_signature_ourp_mResxE98d4L&state=DBYzDGoRfUcLJZp0S6VzZJ7TE9wpJqSWYH_0hbERLng",
+      "origin": "http://127.0.0.2:62583",
       "cookies_sent": [
         {
           "name": "rp1_tx",
-          "value_preview": "zNSTIQ7_..."
+          "value_preview": "iPTAFQ82..."
         }
       ],
       "request_headers": {
-        "Host": "127.0.0.2:56659",
-        "Cookie": "rp1_tx=zNSTIQ7_..."
+        "Host": "127.0.0.2:62583",
+        "Cookie": "rp1_tx=iPTAFQ82..."
       },
       "request_body_masked": null,
       "status_code": 401,
@@ -766,7 +766,7 @@
         {
           "name": "rp1_tx",
           "value_preview": "",
-          "origin": "http://127.0.0.2:56659",
+          "origin": "http://127.0.0.2:62583",
           "http_only": true,
           "same_site": "Lax",
           "path": "/",
@@ -778,7 +778,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "96",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -788,23 +788,23 @@
       "hop_id": 22,
       "scenario": "C",
       "step": "NC-09_hop1",
-      "timestamp_utc": "2026-12-07T16:39:10.938807Z",
-      "duration_ms": 16.03,
+      "timestamp_utc": "2026-12-07T16:50:47.799655Z",
+      "duration_ms": 15.74,
       "method": "GET",
-      "url": "http://127.0.0.2:56659/",
-      "origin": "http://127.0.0.2:56659",
+      "url": "http://127.0.0.2:62583/",
+      "origin": "http://127.0.0.2:62583",
       "cookies_sent": [],
       "request_headers": {
-        "Host": "127.0.0.2:56659"
+        "Host": "127.0.0.2:62583"
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=t6GcRMU0Kqh2eq75KwU6WgvCks68Jpn5ElkBZG591HY&nonce=nswC0eIfeEMFERsOdZN4YRvDFNlZBAHc2O10_8o6WwM&code_challenge=r2CDN-leJvvCpvmpvGWQ0qJcbcB81pKBtIVl--vfgTA&code_challenge_method=S256",
+      "location": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=2gCKaCmrlM7ZS11fLytSG9mh93ctnyFMRGhNNhruRCM&nonce=bysqE50r80KOv0SYKKhL57bpvVTfAezqyrwfwef33_w&code_challenge=cxbuU58y78D6PLH3ST-6VwYRp033-uKYXWmeiTnP6EY&code_challenge_method=S256",
       "set_cookies": [
         {
           "name": "rp1_tx",
-          "value_preview": "NxNF8N1m...",
-          "origin": "http://127.0.0.2:56659",
+          "value_preview": "60RX5R8G...",
+          "origin": "http://127.0.0.2:62583",
           "http_only": true,
           "same_site": "Lax",
           "path": "/",
@@ -812,11 +812,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=t6GcRMU0Kqh2eq75KwU6WgvCks68Jpn5ElkBZG591HY&nonce=nswC0eIfeEMFERsOdZN4YRvDFNlZBAHc2O10_8o6WwM&code_challenge=r2CDN-leJvvCpvmpvGWQ0qJcbcB81pKBtIVl--vfgTA&code_challenge_method=S256",
+        "location": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=2gCKaCmrlM7ZS11fLytSG9mh93ctnyFMRGhNNhruRCM&nonce=bysqE50r80KOv0SYKKhL57bpvVTfAezqyrwfwef33_w&code_challenge=cxbuU58y78D6PLH3ST-6VwYRp033-uKYXWmeiTnP6EY&code_challenge_method=S256",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -826,24 +826,24 @@
       "hop_id": 23,
       "scenario": "C",
       "step": "NC-09_hop2",
-      "timestamp_utc": "2026-12-07T16:39:10.954088Z",
-      "duration_ms": 15.09,
+      "timestamp_utc": "2026-12-07T16:50:47.814519Z",
+      "duration_ms": 14.68,
       "method": "GET",
-      "url": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A56659%2Fcallback&scope=openid+profile+email&state=t6GcRMU0Kqh2eq75KwU6WgvCks68Jpn5ElkBZG591HY&nonce=nswC0eIfeEMFERsOdZN4YRvDFNlZBAHc2O10_8o6WwM&code_challenge=r2CDN-leJvvCpvmpvGWQ0qJcbcB81pKBtIVl--vfgTA&code_challenge_method=S256",
-      "origin": "http://127.0.0.1:56658",
+      "url": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A62583%2Fcallback&scope=openid+profile+email&state=2gCKaCmrlM7ZS11fLytSG9mh93ctnyFMRGhNNhruRCM&nonce=bysqE50r80KOv0SYKKhL57bpvVTfAezqyrwfwef33_w&code_challenge=cxbuU58y78D6PLH3ST-6VwYRp033-uKYXWmeiTnP6EY&code_challenge_method=S256",
+      "origin": "http://127.0.0.1:62582",
       "cookies_sent": [],
       "request_headers": {
-        "Host": "127.0.0.1:56658"
+        "Host": "127.0.0.1:62582"
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.2:56659/callback?code=rogue_alg_none_Ex9UKy6tE6exK_l_&state=t6GcRMU0Kqh2eq75KwU6WgvCks68Jpn5ElkBZG591HY",
+      "location": "http://127.0.0.2:62583/callback?code=rogue_alg_none_u7lzoOdEu6m3Yu-N&state=2gCKaCmrlM7ZS11fLytSG9mh93ctnyFMRGhNNhruRCM",
       "set_cookies": [],
       "response_headers": {
-        "location": "http://127.0.0.2:56659/callback?code=rogue_alg_none_Ex9UKy6tE6exK_l_&state=t6GcRMU0Kqh2eq75KwU6WgvCks68Jpn5ElkBZG591HY",
+        "location": "http://127.0.0.2:62583/callback?code=rogue_alg_none_u7lzoOdEu6m3Yu-N&state=2gCKaCmrlM7ZS11fLytSG9mh93ctnyFMRGhNNhruRCM",
         "cache-control": "no-store",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -853,20 +853,20 @@
       "hop_id": 24,
       "scenario": "C",
       "step": "NC-09_hop3",
-      "timestamp_utc": "2026-12-07T16:39:10.958103Z",
-      "duration_ms": 3.74,
+      "timestamp_utc": "2026-12-07T16:50:47.833062Z",
+      "duration_ms": 18.25,
       "method": "GET",
-      "url": "http://127.0.0.2:56659/callback?code=rogue_alg_none_Ex9UKy6tE6exK_l_&state=t6GcRMU0Kqh2eq75KwU6WgvCks68Jpn5ElkBZG591HY",
-      "origin": "http://127.0.0.2:56659",
+      "url": "http://127.0.0.2:62583/callback?code=rogue_alg_none_u7lzoOdEu6m3Yu-N&state=2gCKaCmrlM7ZS11fLytSG9mh93ctnyFMRGhNNhruRCM",
+      "origin": "http://127.0.0.2:62583",
       "cookies_sent": [
         {
           "name": "rp1_tx",
-          "value_preview": "NxNF8N1m..."
+          "value_preview": "60RX5R8G..."
         }
       ],
       "request_headers": {
-        "Host": "127.0.0.2:56659",
-        "Cookie": "rp1_tx=NxNF8N1m..."
+        "Host": "127.0.0.2:62583",
+        "Cookie": "rp1_tx=60RX5R8G..."
       },
       "request_body_masked": null,
       "status_code": 401,
@@ -875,7 +875,7 @@
         {
           "name": "rp1_tx",
           "value_preview": "",
-          "origin": "http://127.0.0.2:56659",
+          "origin": "http://127.0.0.2:62583",
           "http_only": true,
           "same_site": "Lax",
           "path": "/",
@@ -887,7 +887,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "80",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -897,23 +897,23 @@
       "hop_id": 25,
       "scenario": "C",
       "step": "NC-10_hop1",
-      "timestamp_utc": "2026-12-07T16:39:10.964509Z",
-      "duration_ms": 2.65,
+      "timestamp_utc": "2026-12-07T16:50:47.877978Z",
+      "duration_ms": 16.25,
       "method": "GET",
-      "url": "http://127.0.0.3:56660/",
-      "origin": "http://127.0.0.3:56660",
+      "url": "http://127.0.0.3:62584/",
+      "origin": "http://127.0.0.3:62584",
       "cookies_sent": [],
       "request_headers": {
-        "Host": "127.0.0.3:56660"
+        "Host": "127.0.0.3:62584"
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A56660%2Fcallback&scope=openid+profile+email&state=xjUp3IOkK-bQIzXcuWl1vS3WWzV6S7QNlTkPFE4kjBo&nonce=FYqfZqp_JgZ9tTKmipg7ShEJAMraccDLtDTyS-O4SJI&code_challenge=EJzARShdf4HmbQ5C0AIZ0e4bmvdDMomsHwI674Kkmkk&code_challenge_method=S256",
+      "location": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A62584%2Fcallback&scope=openid+profile+email&state=tzO9WkyE3fJXilD3d0wYwDCad9SChZ9KMOcnlDg5U1k&nonce=2u1N3-BkJgF6r6CHDeLW_2vUviUiCY_aVfdz6pfetD8&code_challenge=lWJwsJa-uhFFl_FNRW5NWXYRZc9syKvRbPhzNp3erw4&code_challenge_method=S256",
       "set_cookies": [
         {
           "name": "rp2_tx",
-          "value_preview": "SWoCvKx0...",
-          "origin": "http://127.0.0.3:56660",
+          "value_preview": "7O4WG56H...",
+          "origin": "http://127.0.0.3:62584",
           "http_only": true,
           "same_site": "Lax",
           "path": "/",
@@ -921,11 +921,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A56660%2Fcallback&scope=openid+profile+email&state=xjUp3IOkK-bQIzXcuWl1vS3WWzV6S7QNlTkPFE4kjBo&nonce=FYqfZqp_JgZ9tTKmipg7ShEJAMraccDLtDTyS-O4SJI&code_challenge=EJzARShdf4HmbQ5C0AIZ0e4bmvdDMomsHwI674Kkmkk&code_challenge_method=S256",
+        "location": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A62584%2Fcallback&scope=openid+profile+email&state=tzO9WkyE3fJXilD3d0wYwDCad9SChZ9KMOcnlDg5U1k&nonce=2u1N3-BkJgF6r6CHDeLW_2vUviUiCY_aVfdz6pfetD8&code_challenge=lWJwsJa-uhFFl_FNRW5NWXYRZc9syKvRbPhzNp3erw4&code_challenge_method=S256",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -935,24 +935,24 @@
       "hop_id": 26,
       "scenario": "C",
       "step": "NC-10_hop2",
-      "timestamp_utc": "2026-12-07T16:39:10.965740Z",
-      "duration_ms": 1.07,
+      "timestamp_utc": "2026-12-07T16:50:47.879371Z",
+      "duration_ms": 1.23,
       "method": "GET",
-      "url": "http://127.0.0.1:56658/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A56660%2Fcallback&scope=openid+profile+email&state=xjUp3IOkK-bQIzXcuWl1vS3WWzV6S7QNlTkPFE4kjBo&nonce=FYqfZqp_JgZ9tTKmipg7ShEJAMraccDLtDTyS-O4SJI&code_challenge=EJzARShdf4HmbQ5C0AIZ0e4bmvdDMomsHwI674Kkmkk&code_challenge_method=S256",
-      "origin": "http://127.0.0.1:56658",
+      "url": "http://127.0.0.1:62582/authorize?response_type=code&client_id=rp2-docs&redirect_uri=http%3A%2F%2F127.0.0.3%3A62584%2Fcallback&scope=openid+profile+email&state=tzO9WkyE3fJXilD3d0wYwDCad9SChZ9KMOcnlDg5U1k&nonce=2u1N3-BkJgF6r6CHDeLW_2vUviUiCY_aVfdz6pfetD8&code_challenge=lWJwsJa-uhFFl_FNRW5NWXYRZc9syKvRbPhzNp3erw4&code_challenge_method=S256",
+      "origin": "http://127.0.0.1:62582",
       "cookies_sent": [],
       "request_headers": {
-        "Host": "127.0.0.1:56658"
+        "Host": "127.0.0.1:62582"
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.3:56660/callback?code=rogue_cross_rp_aud_2K6Zq9uxH-vBjVhN&state=xjUp3IOkK-bQIzXcuWl1vS3WWzV6S7QNlTkPFE4kjBo",
+      "location": "http://127.0.0.3:62584/callback?code=rogue_cross_rp_aud_ismgxMA_wa6KuR6m&state=tzO9WkyE3fJXilD3d0wYwDCad9SChZ9KMOcnlDg5U1k",
       "set_cookies": [],
       "response_headers": {
-        "location": "http://127.0.0.3:56660/callback?code=rogue_cross_rp_aud_2K6Zq9uxH-vBjVhN&state=xjUp3IOkK-bQIzXcuWl1vS3WWzV6S7QNlTkPFE4kjBo",
+        "location": "http://127.0.0.3:62584/callback?code=rogue_cross_rp_aud_ismgxMA_wa6KuR6m&state=tzO9WkyE3fJXilD3d0wYwDCad9SChZ9KMOcnlDg5U1k",
         "cache-control": "no-store",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -962,20 +962,20 @@
       "hop_id": 27,
       "scenario": "C",
       "step": "NC-10_hop3",
-      "timestamp_utc": "2026-12-07T16:39:10.971903Z",
-      "duration_ms": 5.86,
+      "timestamp_utc": "2026-12-07T16:50:47.896359Z",
+      "duration_ms": 16.72,
       "method": "GET",
-      "url": "http://127.0.0.3:56660/callback?code=rogue_cross_rp_aud_2K6Zq9uxH-vBjVhN&state=xjUp3IOkK-bQIzXcuWl1vS3WWzV6S7QNlTkPFE4kjBo",
-      "origin": "http://127.0.0.3:56660",
+      "url": "http://127.0.0.3:62584/callback?code=rogue_cross_rp_aud_ismgxMA_wa6KuR6m&state=tzO9WkyE3fJXilD3d0wYwDCad9SChZ9KMOcnlDg5U1k",
+      "origin": "http://127.0.0.3:62584",
       "cookies_sent": [
         {
           "name": "rp2_tx",
-          "value_preview": "SWoCvKx0..."
+          "value_preview": "7O4WG56H..."
         }
       ],
       "request_headers": {
-        "Host": "127.0.0.3:56660",
-        "Cookie": "rp2_tx=SWoCvKx0..."
+        "Host": "127.0.0.3:62584",
+        "Cookie": "rp2_tx=7O4WG56H..."
       },
       "request_body_masked": null,
       "status_code": 401,
@@ -984,7 +984,7 @@
         {
           "name": "rp2_tx",
           "value_preview": "",
-          "origin": "http://127.0.0.3:56660",
+          "origin": "http://127.0.0.3:62584",
           "http_only": true,
           "same_site": "Lax",
           "path": "/",
@@ -996,7 +996,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "89",
-        "date": "Mon, 07 Dec 2026 16:39:10 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:47 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1006,10 +1006,10 @@
       "hop_id": 28,
       "scenario": "C",
       "step": "NC04_authorize",
-      "timestamp_utc": "2026-12-07T16:39:11.344380Z",
-      "duration_ms": 2.06,
+      "timestamp_utc": "2026-12-07T16:50:48.269346Z",
+      "duration_ms": 18.54,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=nc04_s&nonce=nc04_n&code_challenge=Db67JYwGvDfpVOaCsiMkjmziCaGUIbc5tW4z1XpOGVQ&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=nc04_s&nonce=nc04_n&code_challenge=Qpmnw_ZA1ygGVY0wrrIaY52PxOFzefVdOKOwxD9WqRw&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -1024,7 +1024,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "4668",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1034,8 +1034,8 @@
       "hop_id": 29,
       "scenario": "C",
       "step": "NC04_login",
-      "timestamp_utc": "2026-12-07T16:39:11.346037Z",
-      "duration_ms": 1.38,
+      "timestamp_utc": "2026-12-07T16:50:48.284779Z",
+      "duration_ms": 15.17,
       "method": "POST",
       "url": "http://127.0.0.1:4000/login",
       "origin": "http://127.0.0.1:4000",
@@ -1044,13 +1044,13 @@
         "Host": "127.0.0.1:4000",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "tx=GoFeTRJmvt3lJD25wUPjEPmUkG3hIwHA&username=sv001&password=***REDACTED***",
+      "request_body_masked": "tx=WOVWIMdb13G7m05xgEQ2upeKgOrhJeOb&username=sv001&password=***REDACTED***",
       "status_code": 302,
-      "location": "http://127.0.0.2:4001/callback?code=dFI2GcAoCfvKnxoJwt88lyRgyUsjXlW_&state=nc04_s",
+      "location": "http://127.0.0.2:4001/callback?code=P8haM4KMAs_4YtEn2PgP0a-PJJ7hrWAX&state=nc04_s",
       "set_cookies": [
         {
           "name": "op_sso_sid",
-          "value_preview": "GeJGacQj...",
+          "value_preview": "knPK67ta...",
           "origin": "http://127.0.0.1:4000",
           "http_only": true,
           "same_site": "Lax",
@@ -1059,11 +1059,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.2:4001/callback?code=dFI2GcAoCfvKnxoJwt88lyRgyUsjXlW_&state=nc04_s",
+        "location": "http://127.0.0.2:4001/callback?code=P8haM4KMAs_4YtEn2PgP0a-PJJ7hrWAX&state=nc04_s",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1073,23 +1073,23 @@
       "hop_id": 30,
       "scenario": "C",
       "step": "NC04_first_exchange",
-      "timestamp_utc": "2026-12-07T16:39:11.363189Z",
-      "duration_ms": 16.84,
+      "timestamp_utc": "2026-12-07T16:50:48.301182Z",
+      "duration_ms": 16.11,
       "method": "POST",
       "url": "http://127.0.0.1:4000/token",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "GeJGacQj..."
+          "value_preview": "knPK67ta..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=GeJGacQj...",
+        "Cookie": "op_sso_sid=knPK67ta...",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "grant_type=authorization_code&code=dFI2GcAoCfvKnxoJwt88lyRgyUsjXlW_&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
+      "request_body_masked": "grant_type=authorization_code&code=P8haM4KMAs_4YtEn2PgP0a-PJJ7hrWAX&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
       "status_code": 200,
       "location": null,
       "set_cookies": [],
@@ -1098,7 +1098,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "1173",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1106,19 +1106,19 @@
         "header": {
           "alg": "RS256",
           "typ": "JWT",
-          "kid": "op-rsa-oRhSXLt3admu"
+          "kid": "op-rsa--neALCg-Yrmj"
         },
         "claims": {
           "iss": "http://127.0.0.1:4000",
           "sub": "hust-sv-20220001",
           "aud": "rp1-portal",
-          "exp": 1796661851,
-          "iat": 1796661551,
-          "auth_time": 1796661551,
+          "exp": 1796662548,
+          "iat": 1796662248,
+          "auth_time": 1796662248,
           "nonce": "nc04_n",
-          "at_hash": "MECx52pJDIjDj_ZNJko69A",
-          "sid": "28a1cf77-2b43-481f-84fb-73d9bf89ab21",
-          "jti": "9f4b9235-97a4-4395-b99a-c793e4647839",
+          "at_hash": "CWoyG4ALreBMf-3BBN1pRw",
+          "sid": "b8106be8-e4f8-4111-9096-4d8f2569e174",
+          "jti": "b39023f4-1e88-44a0-b2ac-c9372c370a5e",
           "name": "Nguyễn Văn An",
           "email": "an.nv220001@sis.hust.edu.vn",
           "preferred_username": "sv001",
@@ -1130,20 +1130,20 @@
       "hop_id": 31,
       "scenario": "C",
       "step": "NC04_userinfo_before_replay",
-      "timestamp_utc": "2026-12-07T16:39:11.378218Z",
-      "duration_ms": 14.76,
+      "timestamp_utc": "2026-12-07T16:50:48.315459Z",
+      "duration_ms": 13.99,
       "method": "GET",
       "url": "http://127.0.0.1:4000/userinfo",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "GeJGacQj..."
+          "value_preview": "knPK67ta..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=GeJGacQj...",
+        "Cookie": "op_sso_sid=knPK67ta...",
         "Authorization": "Bearer ***REDACTED***"
       },
       "request_body_masked": null,
@@ -1155,7 +1155,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "243",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1165,23 +1165,23 @@
       "hop_id": 32,
       "scenario": "C",
       "step": "NC04_replay_exchange",
-      "timestamp_utc": "2026-12-07T16:39:11.394132Z",
-      "duration_ms": 15.67,
+      "timestamp_utc": "2026-12-07T16:50:48.331042Z",
+      "duration_ms": 15.36,
       "method": "POST",
       "url": "http://127.0.0.1:4000/token",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "GeJGacQj..."
+          "value_preview": "knPK67ta..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=GeJGacQj...",
+        "Cookie": "op_sso_sid=knPK67ta...",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "grant_type=authorization_code&code=dFI2GcAoCfvKnxoJwt88lyRgyUsjXlW_&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
+      "request_body_masked": "grant_type=authorization_code&code=P8haM4KMAs_4YtEn2PgP0a-PJJ7hrWAX&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
       "status_code": 400,
       "location": null,
       "set_cookies": [],
@@ -1190,7 +1190,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "88",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1200,20 +1200,20 @@
       "hop_id": 33,
       "scenario": "C",
       "step": "NC04_userinfo_after_replay",
-      "timestamp_utc": "2026-12-07T16:39:11.395841Z",
-      "duration_ms": 1.4,
+      "timestamp_utc": "2026-12-07T16:50:48.345947Z",
+      "duration_ms": 14.66,
       "method": "GET",
       "url": "http://127.0.0.1:4000/userinfo",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "GeJGacQj..."
+          "value_preview": "knPK67ta..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=GeJGacQj...",
+        "Cookie": "op_sso_sid=knPK67ta...",
         "Authorization": "Bearer ***REDACTED***"
       },
       "request_body_masked": null,
@@ -1226,7 +1226,7 @@
         "pragma": "no-cache",
         "content-length": "94",
         "www-authenticate": "Bearer error=\"invalid_token\"",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1236,10 +1236,10 @@
       "hop_id": 34,
       "scenario": "C",
       "step": "NC05_unregistered_redirect_uri",
-      "timestamp_utc": "2026-12-07T16:39:11.410023Z",
-      "duration_ms": 13.87,
+      "timestamp_utc": "2026-12-07T16:50:48.361155Z",
+      "duration_ms": 14.97,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.9%3A9999%2Fevil&response_type=code&scope=openid&state=s_evil&nonce=n_evil&code_challenge=Db67JYwGvDfpVOaCsiMkjmziCaGUIbc5tW4z1XpOGVQ&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.9%3A9999%2Fevil&response_type=code&scope=openid&state=s_evil&nonce=n_evil&code_challenge=Qpmnw_ZA1ygGVY0wrrIaY52PxOFzefVdOKOwxD9WqRw&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -1255,7 +1255,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "95",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1265,10 +1265,10 @@
       "hop_id": 35,
       "scenario": "C",
       "step": "NC06_path_traversal_redirect_uri",
-      "timestamp_utc": "2026-12-07T16:39:11.411961Z",
-      "duration_ms": 1.6,
+      "timestamp_utc": "2026-12-07T16:50:48.376806Z",
+      "duration_ms": 15.41,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback%2F..%2Fout%3Fnext%3Dhttp%3A%2F%2F127.0.0.9%3A9999%2Fcollector&response_type=code&scope=openid&state=s_nc06&nonce=n_nc06&code_challenge=Db67JYwGvDfpVOaCsiMkjmziCaGUIbc5tW4z1XpOGVQ&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback%2F..%2Fout%3Fnext%3Dhttp%3A%2F%2F127.0.0.9%3A9999%2Fcollector&response_type=code&scope=openid&state=s_nc06&nonce=n_nc06&code_challenge=Qpmnw_ZA1ygGVY0wrrIaY52PxOFzefVdOKOwxD9WqRw&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -1284,7 +1284,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "95",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1294,8 +1294,8 @@
       "hop_id": 36,
       "scenario": "C",
       "step": "NC07_implicit_flow_rejected",
-      "timestamp_utc": "2026-12-07T16:39:11.424856Z",
-      "duration_ms": 12.64,
+      "timestamp_utc": "2026-12-07T16:50:48.392472Z",
+      "duration_ms": 15.44,
       "method": "GET",
       "url": "http://127.0.0.1:4000/authorize?client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&response_type=token&scope=openid&state=s_nc07",
       "origin": "http://127.0.0.1:4000",
@@ -1313,7 +1313,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "124",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1323,10 +1323,10 @@
       "hop_id": 37,
       "scenario": "C",
       "step": "NC08_authorize",
-      "timestamp_utc": "2026-12-07T16:39:11.427065Z",
-      "duration_ms": 1.77,
+      "timestamp_utc": "2026-12-07T16:50:48.408218Z",
+      "duration_ms": 15.48,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=nc08_s&nonce=nc08_n&code_challenge=UNtv6dvA8bKdQSLy1AbAibvmxWlfXBO1u84Ka-qzZVw&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=nc08_s&nonce=nc08_n&code_challenge=rdzaaHXRVZGbnSG2ZRPU3FGopYExhr1hHHcm_LTBGK0&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -1341,7 +1341,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "4668",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1351,8 +1351,8 @@
       "hop_id": 38,
       "scenario": "C",
       "step": "NC08_login",
-      "timestamp_utc": "2026-12-07T16:39:11.441405Z",
-      "duration_ms": 14.07,
+      "timestamp_utc": "2026-12-07T16:50:48.424243Z",
+      "duration_ms": 15.77,
       "method": "POST",
       "url": "http://127.0.0.1:4000/login",
       "origin": "http://127.0.0.1:4000",
@@ -1361,13 +1361,13 @@
         "Host": "127.0.0.1:4000",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "tx=j7vpr7yCosCWqsSiAy-lbR3FHtLLl90q&username=sv001&password=***REDACTED***",
+      "request_body_masked": "tx=np136MCfIB2gUIgDH_TwIqCLSEUV_IwV&username=sv001&password=***REDACTED***",
       "status_code": 302,
-      "location": "http://127.0.0.2:4001/callback?code=L4hRJFKKH6uaRjMLnyae0pmEa3_WkxiM&state=nc08_s",
+      "location": "http://127.0.0.2:4001/callback?code=VFTKW-H8EJ9L08GULiXMyaqXFiHNRBkZ&state=nc08_s",
       "set_cookies": [
         {
           "name": "op_sso_sid",
-          "value_preview": "GprINEhU...",
+          "value_preview": "9FNG86Tr...",
           "origin": "http://127.0.0.1:4000",
           "http_only": true,
           "same_site": "Lax",
@@ -1376,11 +1376,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.2:4001/callback?code=L4hRJFKKH6uaRjMLnyae0pmEa3_WkxiM&state=nc08_s",
+        "location": "http://127.0.0.2:4001/callback?code=VFTKW-H8EJ9L08GULiXMyaqXFiHNRBkZ&state=nc08_s",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1390,23 +1390,23 @@
       "hop_id": 39,
       "scenario": "C",
       "step": "NC08_mismatched_token_redirect_uri",
-      "timestamp_utc": "2026-12-07T16:39:11.443903Z",
-      "duration_ms": 2.2,
+      "timestamp_utc": "2026-12-07T16:50:48.440147Z",
+      "duration_ms": 15.63,
       "method": "POST",
       "url": "http://127.0.0.1:4000/token",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "GprINEhU..."
+          "value_preview": "9FNG86Tr..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=GprINEhU...",
+        "Cookie": "op_sso_sid=9FNG86Tr...",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "grant_type=authorization_code&code=L4hRJFKKH6uaRjMLnyae0pmEa3_WkxiM&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback-mismatch&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
+      "request_body_masked": "grant_type=authorization_code&code=VFTKW-H8EJ9L08GULiXMyaqXFiHNRBkZ&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback-mismatch&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
       "status_code": 400,
       "location": null,
       "set_cookies": [],
@@ -1415,7 +1415,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "78",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1425,10 +1425,10 @@
       "hop_id": 40,
       "scenario": "D",
       "step": "D1_prep_authorize",
-      "timestamp_utc": "2026-12-07T16:39:11.457017Z",
-      "duration_ms": 12.78,
+      "timestamp_utc": "2026-12-07T16:50:48.454897Z",
+      "duration_ms": 14.42,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=d1_s&nonce=d1_n&code_challenge=wZ8HJblNiTtYuwJ4qqqKs47zh84ZzHrDj6N5-NkWQ9I&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=d1_s&nonce=d1_n&code_challenge=7F8b8YGOHXgL6lAlkPzYCn8SZF5LG6qRg3Zbf_-vUtU&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -1443,7 +1443,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "4668",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1453,8 +1453,8 @@
       "hop_id": 41,
       "scenario": "D",
       "step": "D1_prep_login",
-      "timestamp_utc": "2026-12-07T16:39:11.460012Z",
-      "duration_ms": 2.54,
+      "timestamp_utc": "2026-12-07T16:50:48.457370Z",
+      "duration_ms": 2.17,
       "method": "POST",
       "url": "http://127.0.0.1:4000/login",
       "origin": "http://127.0.0.1:4000",
@@ -1463,13 +1463,13 @@
         "Host": "127.0.0.1:4000",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "tx=J-va7qdHCg0v241H_vPpAYmD9xoA0tgy&username=sv001&password=***REDACTED***",
+      "request_body_masked": "tx=Ehpn2YjNG34Q4DBSrYHMB78mqlnZSoGH&username=sv001&password=***REDACTED***",
       "status_code": 302,
-      "location": "http://127.0.0.2:4001/callback?code=pbwegsfmC0v_rypGsuYQ0SE_yQY7lyEm&state=d1_s",
+      "location": "http://127.0.0.2:4001/callback?code=zBqvk-9Q7b5N76e2E8COLXwDXIpkjp6Z&state=d1_s",
       "set_cookies": [
         {
           "name": "op_sso_sid",
-          "value_preview": "pwQTudcu...",
+          "value_preview": "Bioyv2C2...",
           "origin": "http://127.0.0.1:4000",
           "http_only": true,
           "same_site": "Lax",
@@ -1478,11 +1478,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.2:4001/callback?code=pbwegsfmC0v_rypGsuYQ0SE_yQY7lyEm&state=d1_s",
+        "location": "http://127.0.0.2:4001/callback?code=zBqvk-9Q7b5N76e2E8COLXwDXIpkjp6Z&state=d1_s",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1492,23 +1492,23 @@
       "hop_id": 42,
       "scenario": "D",
       "step": "D1_token_exchange",
-      "timestamp_utc": "2026-12-07T16:39:11.473599Z",
-      "duration_ms": 13.16,
+      "timestamp_utc": "2026-12-07T16:50:48.471288Z",
+      "duration_ms": 13.62,
       "method": "POST",
       "url": "http://127.0.0.1:4000/token",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "pwQTudcu..."
+          "value_preview": "Bioyv2C2..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=pwQTudcu...",
+        "Cookie": "op_sso_sid=Bioyv2C2...",
         "Content-Type": "application/x-www-form-urlencoded"
       },
-      "request_body_masked": "grant_type=authorization_code&code=pbwegsfmC0v_rypGsuYQ0SE_yQY7lyEm&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
+      "request_body_masked": "grant_type=authorization_code&code=zBqvk-9Q7b5N76e2E8COLXwDXIpkjp6Z&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&client_id=rp1-portal&client_secret=***REDACTED***&code_verifier=***REDACTED***",
       "status_code": 200,
       "location": null,
       "set_cookies": [],
@@ -1517,7 +1517,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "1170",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1525,19 +1525,19 @@
         "header": {
           "alg": "RS256",
           "typ": "JWT",
-          "kid": "op-rsa-oRhSXLt3admu"
+          "kid": "op-rsa--neALCg-Yrmj"
         },
         "claims": {
           "iss": "http://127.0.0.1:4000",
           "sub": "hust-sv-20220001",
           "aud": "rp1-portal",
-          "exp": 1796661851,
-          "iat": 1796661551,
-          "auth_time": 1796661551,
+          "exp": 1796662548,
+          "iat": 1796662248,
+          "auth_time": 1796662248,
           "nonce": "d1_n",
-          "at_hash": "O4sJ0EVMJ-2aP7ArHiKxhw",
-          "sid": "b2727ae1-7898-4cf6-aa48-91c7f1ba056d",
-          "jti": "8bf480f9-d9c5-4746-ab6d-e4cbcce2c799",
+          "at_hash": "7S18t_ggi1E1GbZo2cXFjg",
+          "sid": "152d0383-0804-4943-a5b8-4c630d5447bd",
+          "jti": "a43a62ae-7a64-46cf-99f5-a668ebdda4d3",
           "name": "Nguyễn Văn An",
           "email": "an.nv220001@sis.hust.edu.vn",
           "preferred_username": "sv001",
@@ -1549,20 +1549,20 @@
       "hop_id": 43,
       "scenario": "D",
       "step": "D1_userinfo_before_revoke",
-      "timestamp_utc": "2026-12-07T16:39:11.475490Z",
-      "duration_ms": 1.62,
+      "timestamp_utc": "2026-12-07T16:50:48.473484Z",
+      "duration_ms": 1.92,
       "method": "GET",
       "url": "http://127.0.0.1:4000/userinfo",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "pwQTudcu..."
+          "value_preview": "Bioyv2C2..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=pwQTudcu...",
+        "Cookie": "op_sso_sid=Bioyv2C2...",
         "Authorization": "Bearer ***REDACTED***"
       },
       "request_body_masked": null,
@@ -1574,7 +1574,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "243",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1584,7 +1584,7 @@
       "hop_id": 44,
       "scenario": "D",
       "step": "D1_revoke_access_token",
-      "timestamp_utc": "2026-12-07T16:39:11.488717Z",
+      "timestamp_utc": "2026-12-07T16:50:48.486607Z",
       "duration_ms": 12.86,
       "method": "POST",
       "url": "http://127.0.0.1:4000/revoke",
@@ -1592,12 +1592,12 @@
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "pwQTudcu..."
+          "value_preview": "Bioyv2C2..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=pwQTudcu...",
+        "Cookie": "op_sso_sid=Bioyv2C2...",
         "Content-Type": "application/x-www-form-urlencoded"
       },
       "request_body_masked": "token=***REDACTED***&token_type_hint=access_token&client_id=rp1-portal&client_secret=***REDACTED***",
@@ -1609,7 +1609,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "21",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1619,20 +1619,20 @@
       "hop_id": 45,
       "scenario": "D",
       "step": "D1_userinfo_after_revoke",
-      "timestamp_utc": "2026-12-07T16:39:11.490836Z",
-      "duration_ms": 1.72,
+      "timestamp_utc": "2026-12-07T16:50:48.501289Z",
+      "duration_ms": 14.44,
       "method": "GET",
       "url": "http://127.0.0.1:4000/userinfo",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "pwQTudcu..."
+          "value_preview": "Bioyv2C2..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=pwQTudcu...",
+        "Cookie": "op_sso_sid=Bioyv2C2...",
         "Authorization": "Bearer ***REDACTED***"
       },
       "request_body_masked": null,
@@ -1645,7 +1645,7 @@
         "pragma": "no-cache",
         "content-length": "94",
         "www-authenticate": "Bearer error=\"invalid_token\"",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1655,20 +1655,20 @@
       "hop_id": 46,
       "scenario": "D",
       "step": "D2_op_single_logout_hop1",
-      "timestamp_utc": "2026-12-07T16:39:11.540529Z",
-      "duration_ms": 43.64,
+      "timestamp_utc": "2026-12-07T16:50:48.567669Z",
+      "duration_ms": 35.08,
       "method": "GET",
       "url": "http://127.0.0.1:4000/logout?post_logout_redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2F%3Flogged_out%3D1",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [
         {
           "name": "op_sso_sid",
-          "value_preview": "z7zZt6pi..."
+          "value_preview": "TUVYpKbm..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.1:4000",
-        "Cookie": "op_sso_sid=z7zZt6pi..."
+        "Cookie": "op_sso_sid=TUVYpKbm..."
       },
       "request_body_masked": null,
       "status_code": 302,
@@ -1689,7 +1689,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1699,20 +1699,20 @@
       "hop_id": 47,
       "scenario": "D",
       "step": "D2_op_single_logout_hop2",
-      "timestamp_utc": "2026-12-07T16:39:11.544458Z",
-      "duration_ms": 3.49,
+      "timestamp_utc": "2026-12-07T16:50:48.580269Z",
+      "duration_ms": 12.37,
       "method": "GET",
       "url": "http://127.0.0.2:4001/?logged_out=1",
       "origin": "http://127.0.0.2:4001",
       "cookies_sent": [
         {
           "name": "rp1_sid",
-          "value_preview": "HvPWnni2..."
+          "value_preview": "Fvg_ujHJ..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.2:4001",
-        "Cookie": "rp1_sid=HvPWnni2..."
+        "Cookie": "rp1_sid=Fvg_ujHJ..."
       },
       "request_body_masked": null,
       "status_code": 200,
@@ -1723,7 +1723,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "2937",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1733,20 +1733,20 @@
       "hop_id": 48,
       "scenario": "D",
       "step": "D2_post_rp1_session",
-      "timestamp_utc": "2026-12-07T16:39:11.547835Z",
-      "duration_ms": 2.93,
+      "timestamp_utc": "2026-12-07T16:50:48.595388Z",
+      "duration_ms": 14.84,
       "method": "GET",
       "url": "http://127.0.0.2:4001/api/session",
       "origin": "http://127.0.0.2:4001",
       "cookies_sent": [
         {
           "name": "rp1_sid",
-          "value_preview": "HvPWnni2..."
+          "value_preview": "Fvg_ujHJ..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.2:4001",
-        "Cookie": "rp1_sid=HvPWnni2..."
+        "Cookie": "rp1_sid=Fvg_ujHJ..."
       },
       "request_body_masked": null,
       "status_code": 401,
@@ -1757,7 +1757,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "127",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1767,20 +1767,20 @@
       "hop_id": 49,
       "scenario": "D",
       "step": "D2_post_rp2_session",
-      "timestamp_utc": "2026-12-07T16:39:11.550162Z",
-      "duration_ms": 2.04,
+      "timestamp_utc": "2026-12-07T16:50:48.610606Z",
+      "duration_ms": 14.97,
       "method": "GET",
       "url": "http://127.0.0.3:4002/api/session",
       "origin": "http://127.0.0.3:4002",
       "cookies_sent": [
         {
           "name": "rp2_sid",
-          "value_preview": "a-G8hwW7..."
+          "value_preview": "ao8Yb0Rx..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.3:4002",
-        "Cookie": "rp2_sid=a-G8hwW7..."
+        "Cookie": "rp2_sid=ao8Yb0Rx..."
       },
       "request_body_masked": null,
       "status_code": 401,
@@ -1791,7 +1791,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "131",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1801,28 +1801,28 @@
       "hop_id": 50,
       "scenario": "D",
       "step": "D2_revisit_rp1_hop1",
-      "timestamp_utc": "2026-12-07T16:39:11.552351Z",
-      "duration_ms": 1.78,
+      "timestamp_utc": "2026-12-07T16:50:48.626879Z",
+      "duration_ms": 15.99,
       "method": "GET",
       "url": "http://127.0.0.2:4001/",
       "origin": "http://127.0.0.2:4001",
       "cookies_sent": [
         {
           "name": "rp1_sid",
-          "value_preview": "HvPWnni2..."
+          "value_preview": "Fvg_ujHJ..."
         }
       ],
       "request_headers": {
         "Host": "127.0.0.2:4001",
-        "Cookie": "rp1_sid=HvPWnni2..."
+        "Cookie": "rp1_sid=Fvg_ujHJ..."
       },
       "request_body_masked": null,
       "status_code": 302,
-      "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=GaM2FL_K-ZoxP34bBpNr-nD6uRqQpZW1RCkDtrD-hpg&nonce=u2olbcTEwM9eFL29HTeRXU66vcCn-_b5goZELoErUGk&code_challenge=sgKPhpqT433Wl74Juf6ysweh7RiD7rV1BRLuxGrhdTc&code_challenge_method=S256",
+      "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=LhFEOqmnF61fsgqQ2fwbrEYkAJdjS8jUfpnz3UFpF9Y&nonce=ujzS51C4SbqSP3QBCRLuxwXZ7j9Dz1Xw16tV5n3bXKg&code_challenge=FwNHcK7SnxWnS8e9floWpOKCQ4tEjgfvtYgpjf6c4x8&code_challenge_method=S256",
       "set_cookies": [
         {
           "name": "rp1_tx",
-          "value_preview": "F6ZglY4g...",
+          "value_preview": "yY5oadBE...",
           "origin": "http://127.0.0.2:4001",
           "http_only": true,
           "same_site": "Lax",
@@ -1831,11 +1831,11 @@
         }
       ],
       "response_headers": {
-        "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=GaM2FL_K-ZoxP34bBpNr-nD6uRqQpZW1RCkDtrD-hpg&nonce=u2olbcTEwM9eFL29HTeRXU66vcCn-_b5goZELoErUGk&code_challenge=sgKPhpqT433Wl74Juf6ysweh7RiD7rV1BRLuxGrhdTc&code_challenge_method=S256",
+        "location": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=LhFEOqmnF61fsgqQ2fwbrEYkAJdjS8jUfpnz3UFpF9Y&nonce=ujzS51C4SbqSP3QBCRLuxwXZ7j9Dz1Xw16tV5n3bXKg&code_challenge=FwNHcK7SnxWnS8e9floWpOKCQ4tEjgfvtYgpjf6c4x8&code_challenge_method=S256",
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "0",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1845,10 +1845,10 @@
       "hop_id": 51,
       "scenario": "D",
       "step": "D2_revisit_rp1_hop2",
-      "timestamp_utc": "2026-12-07T16:39:11.554676Z",
-      "duration_ms": 1.97,
+      "timestamp_utc": "2026-12-07T16:50:48.642992Z",
+      "duration_ms": 15.87,
       "method": "GET",
-      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=GaM2FL_K-ZoxP34bBpNr-nD6uRqQpZW1RCkDtrD-hpg&nonce=u2olbcTEwM9eFL29HTeRXU66vcCn-_b5goZELoErUGk&code_challenge=sgKPhpqT433Wl74Juf6ysweh7RiD7rV1BRLuxGrhdTc&code_challenge_method=S256",
+      "url": "http://127.0.0.1:4000/authorize?response_type=code&client_id=rp1-portal&redirect_uri=http%3A%2F%2F127.0.0.2%3A4001%2Fcallback&scope=openid+profile+email&state=LhFEOqmnF61fsgqQ2fwbrEYkAJdjS8jUfpnz3UFpF9Y&nonce=ujzS51C4SbqSP3QBCRLuxwXZ7j9Dz1Xw16tV5n3bXKg&code_challenge=FwNHcK7SnxWnS8e9floWpOKCQ4tEjgfvtYgpjf6c4x8&code_challenge_method=S256",
       "origin": "http://127.0.0.1:4000",
       "cookies_sent": [],
       "request_headers": {
@@ -1863,7 +1863,7 @@
         "cache-control": "no-store",
         "pragma": "no-cache",
         "content-length": "4668",
-        "date": "Mon, 07 Dec 2026 16:39:11 GMT",
+        "date": "Mon, 07 Dec 2026 16:50:48 GMT",
         "connection": "keep-alive",
         "keep-alive": "timeout=5"
       },
@@ -1877,23 +1877,23 @@
       "client_id": "rp1-portal",
       "cookie_name": "rp1_sid",
       "sub": "hust-sv-20220001",
-      "op_sid": "a95f4187-75dd-4fab-8f53-05a1eef61e14",
+      "op_sid": "02f7d008-81ba-49f9-b1ca-7f1e52eb9a5a",
       "id_token_header": {
         "alg": "RS256",
         "typ": "JWT",
-        "kid": "op-rsa-oRhSXLt3admu"
+        "kid": "op-rsa--neALCg-Yrmj"
       },
       "id_token_claims": {
         "iss": "http://127.0.0.1:4000",
         "sub": "hust-sv-20220001",
         "aud": "rp1-portal",
-        "exp": 1796661849,
-        "iat": 1796661549,
-        "auth_time": 1796661549,
-        "nonce": "oDF0rJrFyGtkocYBJpHB8RtmyJ7HIxA409oRAHD-Azo",
-        "at_hash": "JUoNXr-upISPkyOb02NH9Q",
-        "sid": "a95f4187-75dd-4fab-8f53-05a1eef61e14",
-        "jti": "54208421-5246-4eab-b2b5-5d81c570bd9c",
+        "exp": 1796662545,
+        "iat": 1796662245,
+        "auth_time": 1796662245,
+        "nonce": "cxjpz4HrCdAN5IXZxwwAbjhf5AYeyj-RahPwyjQ6tmM",
+        "at_hash": "LRFqqG9e9vsWaOroGu9yRA",
+        "sid": "02f7d008-81ba-49f9-b1ca-7f1e52eb9a5a",
+        "jti": "f771fb33-9b98-4637-9f63-1ad45f7afebd",
         "name": "Nguyễn Văn An",
         "email": "an.nv220001@sis.hust.edu.vn",
         "preferred_username": "sv001",
@@ -1903,13 +1903,13 @@
         "iss": "http://127.0.0.1:4000",
         "sub": "hust-sv-20220001",
         "aud": "rp1-portal",
-        "exp": 1796661849,
-        "iat": 1796661549,
-        "auth_time": 1796661549,
-        "nonce": "oDF0rJrFyGtkocYBJpHB8RtmyJ7HIxA409oRAHD-Azo",
-        "at_hash": "JUoNXr-upISPkyOb02NH9Q",
-        "sid": "a95f4187-75dd-4fab-8f53-05a1eef61e14",
-        "jti": "54208421-5246-4eab-b2b5-5d81c570bd9c",
+        "exp": 1796662545,
+        "iat": 1796662245,
+        "auth_time": 1796662245,
+        "nonce": "cxjpz4HrCdAN5IXZxwwAbjhf5AYeyj-RahPwyjQ6tmM",
+        "at_hash": "LRFqqG9e9vsWaOroGu9yRA",
+        "sid": "02f7d008-81ba-49f9-b1ca-7f1e52eb9a5a",
+        "jti": "f771fb33-9b98-4637-9f63-1ad45f7afebd",
         "name": "Nguyễn Văn An",
         "email": "an.nv220001@sis.hust.edu.vn",
         "preferred_username": "sv001",
@@ -1932,23 +1932,23 @@
       "client_id": "rp2-docs",
       "cookie_name": "rp2_sid",
       "sub": "hust-sv-20220001",
-      "op_sid": "a95f4187-75dd-4fab-8f53-05a1eef61e14",
+      "op_sid": "02f7d008-81ba-49f9-b1ca-7f1e52eb9a5a",
       "id_token_header": {
         "alg": "RS256",
         "typ": "JWT",
-        "kid": "op-rsa-oRhSXLt3admu"
+        "kid": "op-rsa--neALCg-Yrmj"
       },
       "id_token_claims": {
         "iss": "http://127.0.0.1:4000",
         "sub": "hust-sv-20220001",
         "aud": "rp2-docs",
-        "exp": 1796661849,
-        "iat": 1796661549,
-        "auth_time": 1796661549,
-        "nonce": "xvSwJqIme_FkJQUUfo0Qz5h2ZrG6-0BczlhUaCbimSE",
-        "at_hash": "jvZmOpYjAMhW80FRO-rr3A",
-        "sid": "a95f4187-75dd-4fab-8f53-05a1eef61e14",
-        "jti": "fc68d5b1-ff04-43e7-ae17-13726287ecf2",
+        "exp": 1796662545,
+        "iat": 1796662245,
+        "auth_time": 1796662245,
+        "nonce": "KTjNNzrcrXWjqodHr03MfnuTLqLMo7oaD0Kx2e-BeYQ",
+        "at_hash": "-pi9ZtlJfm5eGBwyh_WhCg",
+        "sid": "02f7d008-81ba-49f9-b1ca-7f1e52eb9a5a",
+        "jti": "bbc3f624-c95b-4202-ab53-969350d1ff57",
         "name": "Nguyễn Văn An",
         "email": "an.nv220001@sis.hust.edu.vn",
         "preferred_username": "sv001",
@@ -1958,13 +1958,13 @@
         "iss": "http://127.0.0.1:4000",
         "sub": "hust-sv-20220001",
         "aud": "rp2-docs",
-        "exp": 1796661849,
-        "iat": 1796661549,
-        "auth_time": 1796661549,
-        "nonce": "xvSwJqIme_FkJQUUfo0Qz5h2ZrG6-0BczlhUaCbimSE",
-        "at_hash": "jvZmOpYjAMhW80FRO-rr3A",
-        "sid": "a95f4187-75dd-4fab-8f53-05a1eef61e14",
-        "jti": "fc68d5b1-ff04-43e7-ae17-13726287ecf2",
+        "exp": 1796662545,
+        "iat": 1796662245,
+        "auth_time": 1796662245,
+        "nonce": "KTjNNzrcrXWjqodHr03MfnuTLqLMo7oaD0Kx2e-BeYQ",
+        "at_hash": "-pi9ZtlJfm5eGBwyh_WhCg",
+        "sid": "02f7d008-81ba-49f9-b1ca-7f1e52eb9a5a",
+        "jti": "bbc3f624-c95b-4202-ab53-969350d1ff57",
         "name": "Nguyễn Văn An",
         "email": "an.nv220001@sis.hust.edu.vn",
         "preferred_username": "sv001",
@@ -1985,7 +1985,7 @@
   "backchannel_events": [
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:08.440Z",
+      "ts": "2026-12-07T16:50:45.320Z",
       "event": "discovery_served",
       "method": "GET",
       "path": "/.well-known/openid-configuration",
@@ -1996,7 +1996,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:08.533Z",
+      "ts": "2026-12-07T16:50:45.418Z",
       "event": "discovery_served",
       "method": "GET",
       "path": "/.well-known/openid-configuration",
@@ -2007,7 +2007,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:08.536Z",
+      "ts": "2026-12-07T16:50:45.423Z",
       "event": "discovery_served",
       "method": "GET",
       "path": "/.well-known/openid-configuration",
@@ -2018,7 +2018,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:08.541Z",
+      "ts": "2026-12-07T16:50:45.428Z",
       "event": "jwks_served",
       "method": "GET",
       "path": "/jwks",
@@ -2026,12 +2026,12 @@
       "client_id": null,
       "error": null,
       "details": {
-        "kid": "op-rsa-oRhSXLt3admu"
+        "kid": "op-rsa--neALCg-Yrmj"
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:08.546Z",
+      "ts": "2026-12-07T16:50:45.432Z",
       "event": "jwks_served",
       "method": "GET",
       "path": "/jwks",
@@ -2039,12 +2039,12 @@
       "client_id": null,
       "error": null,
       "details": {
-        "kid": "op-rsa-oRhSXLt3admu"
+        "kid": "op-rsa--neALCg-Yrmj"
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:09.039Z",
+      "ts": "2026-12-07T16:50:45.933Z",
       "event": "token_issued",
       "method": "POST",
       "path": "/token",
@@ -2054,14 +2054,14 @@
       "details": {
         "grant_type": "authorization_code",
         "pkce_verified": true,
-        "at_hash": "JUoNXr-upISPkyOb02NH9Q",
-        "kid": "op-rsa-oRhSXLt3admu",
-        "jti": "54208421-5246-4eab-b2b5-5d81c570bd9c"
+        "at_hash": "LRFqqG9e9vsWaOroGu9yRA",
+        "kid": "op-rsa--neALCg-Yrmj",
+        "jti": "f771fb33-9b98-4637-9f63-1ad45f7afebd"
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:09.042Z",
+      "ts": "2026-12-07T16:50:45.936Z",
       "event": "userinfo_served",
       "method": "GET",
       "path": "/userinfo",
@@ -2072,7 +2072,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:09.095Z",
+      "ts": "2026-12-07T16:50:45.954Z",
       "event": "token_issued",
       "method": "POST",
       "path": "/token",
@@ -2082,14 +2082,14 @@
       "details": {
         "grant_type": "authorization_code",
         "pkce_verified": true,
-        "at_hash": "jvZmOpYjAMhW80FRO-rr3A",
-        "kid": "op-rsa-oRhSXLt3admu",
-        "jti": "fc68d5b1-ff04-43e7-ae17-13726287ecf2"
+        "at_hash": "-pi9ZtlJfm5eGBwyh_WhCg",
+        "kid": "op-rsa--neALCg-Yrmj",
+        "jti": "bbc3f624-c95b-4202-ab53-969350d1ff57"
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:09.098Z",
+      "ts": "2026-12-07T16:50:45.957Z",
       "event": "userinfo_served",
       "method": "GET",
       "path": "/userinfo",
@@ -2100,7 +2100,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:09.170Z",
+      "ts": "2026-12-07T16:50:45.979Z",
       "event": "token_pkce_failed",
       "method": "POST",
       "path": "/token",
@@ -2111,7 +2111,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.361Z",
+      "ts": "2026-12-07T16:50:48.300Z",
       "event": "token_issued",
       "method": "POST",
       "path": "/token",
@@ -2121,14 +2121,14 @@
       "details": {
         "grant_type": "authorization_code",
         "pkce_verified": true,
-        "at_hash": "MECx52pJDIjDj_ZNJko69A",
-        "kid": "op-rsa-oRhSXLt3admu",
-        "jti": "9f4b9235-97a4-4395-b99a-c793e4647839"
+        "at_hash": "CWoyG4ALreBMf-3BBN1pRw",
+        "kid": "op-rsa--neALCg-Yrmj",
+        "jti": "b39023f4-1e88-44a0-b2ac-c9372c370a5e"
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.376Z",
+      "ts": "2026-12-07T16:50:48.314Z",
       "event": "userinfo_served",
       "method": "GET",
       "path": "/userinfo",
@@ -2139,7 +2139,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.392Z",
+      "ts": "2026-12-07T16:50:48.330Z",
       "event": "token_code_replay_rejected",
       "method": "POST",
       "path": "/token",
@@ -2147,12 +2147,12 @@
       "client_id": "rp1-portal",
       "error": "invalid_grant",
       "details": {
-        "code_prefix": "dFI2GcAo..."
+        "code_prefix": "P8haM4KM..."
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.394Z",
+      "ts": "2026-12-07T16:50:48.345Z",
       "event": "userinfo_rejected",
       "method": "GET",
       "path": "/userinfo",
@@ -2165,7 +2165,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.408Z",
+      "ts": "2026-12-07T16:50:48.360Z",
       "event": "authorize_rejected_redirect_uri",
       "method": "GET",
       "path": "/authorize",
@@ -2178,7 +2178,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.410Z",
+      "ts": "2026-12-07T16:50:48.375Z",
       "event": "authorize_rejected_redirect_uri",
       "method": "GET",
       "path": "/authorize",
@@ -2191,7 +2191,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.423Z",
+      "ts": "2026-12-07T16:50:48.391Z",
       "event": "authorize_rejected_response_type",
       "method": "GET",
       "path": "/authorize",
@@ -2204,7 +2204,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.442Z",
+      "ts": "2026-12-07T16:50:48.439Z",
       "event": "token_redirect_uri_mismatch",
       "method": "POST",
       "path": "/token",
@@ -2215,7 +2215,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.472Z",
+      "ts": "2026-12-07T16:50:48.470Z",
       "event": "token_issued",
       "method": "POST",
       "path": "/token",
@@ -2225,14 +2225,14 @@
       "details": {
         "grant_type": "authorization_code",
         "pkce_verified": true,
-        "at_hash": "O4sJ0EVMJ-2aP7ArHiKxhw",
-        "kid": "op-rsa-oRhSXLt3admu",
-        "jti": "8bf480f9-d9c5-4746-ab6d-e4cbcce2c799"
+        "at_hash": "7S18t_ggi1E1GbZo2cXFjg",
+        "kid": "op-rsa--neALCg-Yrmj",
+        "jti": "a43a62ae-7a64-46cf-99f5-a668ebdda4d3"
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.474Z",
+      "ts": "2026-12-07T16:50:48.472Z",
       "event": "userinfo_served",
       "method": "GET",
       "path": "/userinfo",
@@ -2243,7 +2243,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.487Z",
+      "ts": "2026-12-07T16:50:48.485Z",
       "event": "token_revoked",
       "method": "POST",
       "path": "/revoke",
@@ -2256,7 +2256,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.489Z",
+      "ts": "2026-12-07T16:50:48.500Z",
       "event": "userinfo_rejected",
       "method": "GET",
       "path": "/userinfo",
@@ -2269,7 +2269,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.532Z",
+      "ts": "2026-12-07T16:50:48.562Z",
       "event": "backchannel_logout_sent",
       "method": "POST",
       "path": "http://127.0.0.2:4001/backchannel-logout",
@@ -2280,7 +2280,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:11.538Z",
+      "ts": "2026-12-07T16:50:48.566Z",
       "event": "backchannel_logout_sent",
       "method": "POST",
       "path": "http://127.0.0.3:4002/backchannel-logout",
@@ -2291,7 +2291,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:12.725Z",
+      "ts": "2026-12-07T16:50:49.657Z",
       "event": "token_issued",
       "method": "POST",
       "path": "/token",
@@ -2301,14 +2301,14 @@
       "details": {
         "grant_type": "authorization_code",
         "pkce_verified": true,
-        "at_hash": "LrGU1h2ex8Y90b2x0tu_SQ",
-        "kid": "op-rsa-oRhSXLt3admu",
-        "jti": "b4e9d042-05aa-4b75-aa03-0c567f1e575e"
+        "at_hash": "-kqGYLy2X2gaXV1O3-BkkA",
+        "kid": "op-rsa--neALCg-Yrmj",
+        "jti": "7b5b0474-ac51-40b8-b6a9-8ddcb1f1bac7"
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:12.729Z",
+      "ts": "2026-12-07T16:50:49.660Z",
       "event": "userinfo_served",
       "method": "GET",
       "path": "/userinfo",
@@ -2319,7 +2319,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:13.141Z",
+      "ts": "2026-12-07T16:50:50.044Z",
       "event": "token_issued",
       "method": "POST",
       "path": "/token",
@@ -2329,14 +2329,14 @@
       "details": {
         "grant_type": "authorization_code",
         "pkce_verified": true,
-        "at_hash": "J2f5-ekk0cHTgbCHWcCBHA",
-        "kid": "op-rsa-oRhSXLt3admu",
-        "jti": "18be59ab-c119-452c-b052-51de75d0c938"
+        "at_hash": "-pUdk6vNTSM4M1Bwq6Dkfw",
+        "kid": "op-rsa--neALCg-Yrmj",
+        "jti": "c6d20c80-c181-4a4d-abfa-529233d48fee"
       }
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:13.146Z",
+      "ts": "2026-12-07T16:50:50.047Z",
       "event": "userinfo_served",
       "method": "GET",
       "path": "/userinfo",
@@ -2347,7 +2347,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:13.551Z",
+      "ts": "2026-12-07T16:50:50.419Z",
       "event": "backchannel_logout_sent",
       "method": "POST",
       "path": "http://127.0.0.2:4001/backchannel-logout",
@@ -2358,7 +2358,7 @@
     },
     {
       "source": "op_server",
-      "ts": "2026-12-07T16:39:13.554Z",
+      "ts": "2026-12-07T16:50:50.422Z",
       "event": "backchannel_logout_sent",
       "method": "POST",
       "path": "http://127.0.0.3:4002/backchannel-logout",
@@ -2369,7 +2369,7 @@
     },
     {
       "source": "rp1_server",
-      "ts": "2026-12-07T16:39:08.539Z",
+      "ts": "2026-12-07T16:50:45.424Z",
       "event": "discovery_cached",
       "method": "GET",
       "path": "http://127.0.0.1:4000/.well-known/openid-configuration",
@@ -2383,7 +2383,7 @@
     },
     {
       "source": "rp1_server",
-      "ts": "2026-12-07T16:39:08.543Z",
+      "ts": "2026-12-07T16:50:45.428Z",
       "event": "jwks_cached",
       "method": "GET",
       "path": "http://127.0.0.1:4000/jwks",
@@ -2392,13 +2392,13 @@
       "error": null,
       "details": {
         "kids": [
-          "op-rsa-oRhSXLt3admu"
+          "op-rsa--neALCg-Yrmj"
         ]
       }
     },
     {
       "source": "rp1_server",
-      "ts": "2026-12-07T16:39:09.044Z",
+      "ts": "2026-12-07T16:50:45.937Z",
       "event": "callback_session_created",
       "method": "GET",
       "path": "/callback",
@@ -2406,13 +2406,13 @@
       "client_id": "rp1-portal",
       "error": null,
       "details": {
-        "kid": "op-rsa-oRhSXLt3admu",
-        "at_hash": "JUoNXr-upISPkyOb02NH9Q"
+        "kid": "op-rsa--neALCg-Yrmj",
+        "at_hash": "LRFqqG9e9vsWaOroGu9yRA"
       }
     },
     {
       "source": "rp1_server",
-      "ts": "2026-12-07T16:39:09.216Z",
+      "ts": "2026-12-07T16:50:46.007Z",
       "event": "callback_rejected_state",
       "method": "GET",
       "path": "/callback",
@@ -2423,7 +2423,7 @@
     },
     {
       "source": "rp1_server",
-      "ts": "2026-12-07T16:39:09.234Z",
+      "ts": "2026-12-07T16:50:46.035Z",
       "event": "callback_rejected_state",
       "method": "GET",
       "path": "/callback",
@@ -2434,7 +2434,7 @@
     },
     {
       "source": "rp1_server",
-      "ts": "2026-12-07T16:39:11.524Z",
+      "ts": "2026-12-07T16:50:48.558Z",
       "event": "backchannel_logout_applied",
       "method": "POST",
       "path": "/backchannel-logout",
@@ -2443,12 +2443,12 @@
       "error": null,
       "details": {
         "invalidated_sessions": 1,
-        "jti": "54a2a993-a6a5-4cc6-b4f7-bf9904ca5ead"
+        "jti": "1381ffbb-93ef-44c7-ab42-bf02fe32cb0b"
       }
     },
     {
       "source": "rp1_server",
-      "ts": "2026-12-07T16:39:12.730Z",
+      "ts": "2026-12-07T16:50:49.660Z",
       "event": "callback_session_created",
       "method": "GET",
       "path": "/callback",
@@ -2456,13 +2456,13 @@
       "client_id": "rp1-portal",
       "error": null,
       "details": {
-        "kid": "op-rsa-oRhSXLt3admu",
-        "at_hash": "LrGU1h2ex8Y90b2x0tu_SQ"
+        "kid": "op-rsa--neALCg-Yrmj",
+        "at_hash": "-kqGYLy2X2gaXV1O3-BkkA"
       }
     },
     {
       "source": "rp1_server",
-      "ts": "2026-12-07T16:39:13.550Z",
+      "ts": "2026-12-07T16:50:50.417Z",
       "event": "backchannel_logout_applied",
       "method": "POST",
       "path": "/backchannel-logout",
@@ -2471,12 +2471,12 @@
       "error": null,
       "details": {
         "invalidated_sessions": 1,
-        "jti": "1723039a-3d14-414b-b8ae-6e5f83a3142d"
+        "jti": "7c581600-a80a-42a4-b9fc-79e409a7fee1"
       }
     },
     {
       "source": "rp2_server",
-      "ts": "2026-12-07T16:39:08.543Z",
+      "ts": "2026-12-07T16:50:45.429Z",
       "event": "discovery_cached",
       "method": "GET",
       "path": "http://127.0.0.1:4000/.well-known/openid-configuration",
@@ -2490,7 +2490,7 @@
     },
     {
       "source": "rp2_server",
-      "ts": "2026-12-07T16:39:08.548Z",
+      "ts": "2026-12-07T16:50:45.434Z",
       "event": "jwks_cached",
       "method": "GET",
       "path": "http://127.0.0.1:4000/jwks",
@@ -2499,13 +2499,13 @@
       "error": null,
       "details": {
         "kids": [
-          "op-rsa-oRhSXLt3admu"
+          "op-rsa--neALCg-Yrmj"
         ]
       }
     },
     {
       "source": "rp2_server",
-      "ts": "2026-12-07T16:39:09.099Z",
+      "ts": "2026-12-07T16:50:45.958Z",
       "event": "callback_session_created",
       "method": "GET",
       "path": "/callback",
@@ -2513,13 +2513,13 @@
       "client_id": "rp2-docs",
       "error": null,
       "details": {
-        "kid": "op-rsa-oRhSXLt3admu",
-        "at_hash": "jvZmOpYjAMhW80FRO-rr3A"
+        "kid": "op-rsa--neALCg-Yrmj",
+        "at_hash": "-pi9ZtlJfm5eGBwyh_WhCg"
       }
     },
     {
       "source": "rp2_server",
-      "ts": "2026-12-07T16:39:11.537Z",
+      "ts": "2026-12-07T16:50:48.565Z",
       "event": "backchannel_logout_applied",
       "method": "POST",
       "path": "/backchannel-logout",
@@ -2528,12 +2528,12 @@
       "error": null,
       "details": {
         "invalidated_sessions": 1,
-        "jti": "cc7d98f0-6dd9-477b-b1a4-da9a22ae4835"
+        "jti": "1f15bd5a-b0c5-437b-bd55-87d64c62eb71"
       }
     },
     {
       "source": "rp2_server",
-      "ts": "2026-12-07T16:39:13.148Z",
+      "ts": "2026-12-07T16:50:50.048Z",
       "event": "callback_session_created",
       "method": "GET",
       "path": "/callback",
@@ -2541,13 +2541,13 @@
       "client_id": "rp2-docs",
       "error": null,
       "details": {
-        "kid": "op-rsa-oRhSXLt3admu",
-        "at_hash": "J2f5-ekk0cHTgbCHWcCBHA"
+        "kid": "op-rsa--neALCg-Yrmj",
+        "at_hash": "-pUdk6vNTSM4M1Bwq6Dkfw"
       }
     },
     {
       "source": "rp2_server",
-      "ts": "2026-12-07T16:39:13.553Z",
+      "ts": "2026-12-07T16:50:50.421Z",
       "event": "backchannel_logout_applied",
       "method": "POST",
       "path": "/backchannel-logout",
@@ -2556,7 +2556,7 @@
       "error": null,
       "details": {
         "invalidated_sessions": 0,
-        "jti": "ce2f3fc9-8763-4846-9973-ecfd3bbcfdac"
+        "jti": "e2f72ff7-a74c-438a-902e-ec3961beac37"
       }
     }
   ]

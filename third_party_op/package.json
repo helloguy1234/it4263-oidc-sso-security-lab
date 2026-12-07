@@ -1,0 +1,10 @@
+{
+  "name": "it4263-third-party-certified-op",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Unmodified OpenID Certified panva/node-oidc-provider instance for IT4263 Group 15 cross-validation",
+  "dependencies": {
+    "oidc-provider": "^9.16.1"
+  }
+}

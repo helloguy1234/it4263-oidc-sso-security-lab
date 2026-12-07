@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "security_profile": "hardened",
-  "generated_at_utc": "2026-12-07T16:39:19.724475Z",
+  "generated_at_utc": "2026-12-07T16:50:56.314206Z",
   "runtime": {
     "python_version": "3.14.3",
     "node_version": "v24.15.0",
@@ -19,11 +19,11 @@
     "scenario_b_hops": 4,
     "scenario_c_hops": 30,
     "scenario_d_hops": 12,
-    "scenario_a_duration_ms": 64.55,
-    "scenario_b_duration_ms": 61.19,
-    "scenario_c_duration_ms": 285.26,
-    "scenario_d_duration_ms": 100.53,
-    "avg_hop_latency_ms": 10.03,
+    "scenario_a_duration_ms": 71.01,
+    "scenario_b_duration_ms": 17.15,
+    "scenario_c_duration_ms": 414.44,
+    "scenario_d_duration_ms": 168.55,
+    "avg_hop_latency_ms": 13.16,
     "scenario_b_login_posts": 0,
     "security_controls_passed": 13,
     "security_controls_total": 13,
@@ -41,8 +41,8 @@
       "passed": true,
       "rp1_sub": "hust-sv-20220001",
       "rp1_aud": "rp1-portal",
-      "rp1_nonce": "oDF0rJrFyGtkocYBJpHB8RtmyJ7HIxA409oRAHD-Azo",
-      "rp1_at_hash": "JUoNXr-upISPkyOb02NH9Q"
+      "rp1_nonce": "cxjpz4HrCdAN5IXZxwwAbjhf5AYeyj-RahPwyjQ6tmM",
+      "rp1_at_hash": "LRFqqG9e9vsWaOroGu9yRA"
     },
     "scenario_b": {
       "passed": true,
@@ -50,7 +50,7 @@
       "login_posts_count": 0,
       "rp2_sub": "hust-sv-20220001",
       "rp2_aud": "rp2-docs",
-      "rp2_nonce": "xvSwJqIme_FkJQUUfo0Qz5h2ZrG6-0BczlhUaCbimSE",
+      "rp2_nonce": "KTjNNzrcrXWjqodHr03MfnuTLqLMo7oaD0Kx2e-BeYQ",
       "nonce_distinct_from_rp1": true
     },
     "scenario_c": {
@@ -94,15 +94,15 @@
         "filename": "02_rp1_logged_in.png",
         "width": 1280,
         "height": 820,
-        "size_bytes": 17941,
-        "sha256": "a7849991d86cf96810f52368c76190711332ceff15e23c0a53c9ac200d310269"
+        "size_bytes": 18019,
+        "sha256": "7e6383f39576897595d9c3adf83f4ff8009e88e4e13b1d2bee9b65b85f9080de"
       },
       {
         "filename": "03_rp2_sso_auto_logged_in.png",
         "width": 1280,
         "height": 820,
-        "size_bytes": 17822,
-        "sha256": "a77ec52a9a78d588df773c147b8d4a339eec41c656047193260b96cce14af0f0"
+        "size_bytes": 17949,
+        "sha256": "2e61b1d2a09df52474cb275d6c84f42cfe0d9109ae3cb26e601ca61d73176cdf"
       },
       {
         "filename": "04_post_logout.png",
@@ -123,17 +123,17 @@
   "logs": [
     {
       "filename": "op_server.log",
-      "size_bytes": 13412,
+      "size_bytes": 13416,
       "line_count": 51
     },
     {
       "filename": "rp1_server.log",
-      "size_bytes": 3872,
+      "size_bytes": 3871,
       "line_count": 17
     },
     {
       "filename": "rp2_server.log",
-      "size_bytes": 3134,
+      "size_bytes": 3133,
       "line_count": 13
     }
   ],
