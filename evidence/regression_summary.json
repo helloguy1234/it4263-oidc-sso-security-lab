@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-07T16:50:55.710504Z",
+  "generated_at_utc": "2026-12-07T17:05:07.630230Z",
   "profiles_compared": [
     "baseline",
     "hardened"
