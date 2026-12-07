@@ -4,4 +4,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 third_party_op/node_modules/
+evidence/screenshots_cdp/
+
 

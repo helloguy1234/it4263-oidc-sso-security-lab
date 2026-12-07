@@ -1043,8 +1043,14 @@ def main() -> int:
 
         # =====================================================================
         # HEADLESS EDGE CDP WALKTHROUGH (5 Screenshots @ 1280x820)
+        # Preserve Burp/Chromium manual evidence screenshots if present
         # =====================================================================
-        cdp_info = run_edge_cdp_walkthrough(SCREENSHOTS_DIR)
+        cdp_dir = (
+            EVIDENCE_DIR / "screenshots_cdp"
+            if (SCREENSHOTS_DIR / "06_burp_sso_history.png").exists()
+            else SCREENSHOTS_DIR
+        )
+        cdp_info = run_edge_cdp_walkthrough(cdp_dir)
 
         overall_controls_passed = all(c["passed"] for c in controls)
         assert overall_controls_passed, "One or more security controls failed!"
